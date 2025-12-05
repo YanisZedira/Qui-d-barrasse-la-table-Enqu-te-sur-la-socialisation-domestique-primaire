@@ -1,0 +1,1626 @@
+<!DOCTYPE html><html lang="fr"> <head> <meta charset="utf-8" /> <meta name="viewport" content="width=device-width, initial-scale=1" /> <title>Court et al. (2016) — Socialisation domestique — Fiche + Flashcards</title> <meta name="description" content="Qui débarrasse la table ? Enquête sur la socialisation domestique primaire — Martine Court, Julien Bertrand, Géraldine Bois, Gaële Henri-Panabière et Olivier Vanhée" /> <style> :root{ --bg:#0b1020; --surface:#0f172a; --panel:#111b33; --text:#e6eaf2; --muted:#a3adc2; --link:#7aa2ff; --accent:#f472b6; --accent-2:#a78bfa; --warn:#fbbf24; --ok:#34d399; --danger:#fb7185; --chip:#17233e; --border:#1d2a44; --shadow: 0 10px 28px rgba(0,0,0,.35); --radius:16px; --r-sm:12px; } [data-theme="light"]{ --bg:#f7fafc; --surface:#ffffff; --panel:#ffffff; --text:#0f172a; --muted:#475569; --link:#2563eb; --accent:#db2777; --accent-2:#7c3aed; --warn:#f59e0b; --ok:#22c55e; --danger:#f43f5e; --chip:#e2e8f0; --border:#e5e7eb; --shadow: 0 10px 28px rgba(15, 23, 42, .08); }
+
+*{box-sizing:border-box}
+html,body{margin:0; background:var(--bg); color:var(--text);
+font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Inter, "Helvetica Neue", Arial;}
+a{color:var(--link); text-decoration:none}
+.container{max-width:1180px; margin:28px auto 100px; padding:0 18px}
+
+header.hero{
+background:linear-gradient(140deg, rgba(244,114,182,.15), rgba(167,139,250,.1));
+border:1px solid var(--border);
+border-radius:var(--radius);
+padding:22px;
+box-shadow:var(--shadow);
+}
+
+.callout.danger {
+border-left-color: var(--danger);
+background: linear-gradient(90deg, rgba(251, 113, 133, 0.14), transparent);
+}
+
+.hero h1{margin:0 0 6px; font-size: clamp(18px, 3.5vw, 28px)}
+.hero .sub{margin:0; color:var(--muted); font-size:14px; line-height:1.5}
+.toolbar{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+.btn{
+appearance:none; border:1px solid var(--border); background:var(--surface);
+color:var(--text); padding:10px 14px; border-radius:12px; cursor:pointer;
+font-weight:700; box-shadow:var(--shadow); transition:.18s transform;
+user-select:none;
+}
+.btn:hover{transform: translateY(-1px)}
+.btn:active{transform: translateY(0)}
+.btn.primary{background:var(--link); color:#fff; border-color:transparent}
+.btn.success{background:var(--ok); color:#00140a; border-color:transparent}
+.btn.warn{background:var(--warn); color:#1b1200; border-color:transparent}
+.btn.danger-btn{background:var(--danger); color:#fff; border-color:transparent}
+.btn.ghost{background:transparent}
+
+.grid{display:grid; grid-template-columns: 1fr; gap:22px; margin-top:22px}
+@media (min-width: 1000px){ .grid{ grid-template-columns: 440px 1fr } }
+
+.fc-panel{
+background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+box-shadow:var(--shadow); padding:16px; position:sticky; top:14px; align-self:start;
+}
+.fc-header{display:flex; justify-content:space-between; gap:10px; align-items:center; margin-bottom:10px; flex-wrap:wrap;}
+.fc-title{margin:0; font-size:20px}
+.meta{color:var(--muted); font-size:13px; margin-bottom:8px;}
+.progress{
+height:10px; border-radius:999px; background:rgba(244,114,182,.18); overflow:hidden; border:1px solid var(--border)
+}
+.progress > i{display:block; height:100%; width:0%; background:linear-gradient(90deg, var(--accent), var(--accent-2)); transition:.25s width}
+.score{display:flex; gap:8px; align-items:center; margin:10px 0 6px; flex-wrap:wrap;}
+.score .pill{background:var(--chip); color:var(--muted); border:1px solid var(--border);
+border-radius:999px; padding:6px 12px; font-weight:700; font-size:12px}
+.score .pill.good{background:rgba(52,211,153,.2); color:var(--ok); border-color:var(--ok)}
+.score .pill.bad{background:rgba(251,113,133,.2); color:var(--danger); border-color:var(--danger)}
+.fc-controls{display:flex; gap:8px; flex-wrap:wrap; margin:8px 0 12px}
+
+.fc-cardwrap{margin-top:12px; min-height: 260px;}
+
+.flashcard{
+position: relative; width: 100%; min-height: 260px; cursor: pointer;
+border-radius: 16px; border: 2px solid var(--border);
+background: linear-gradient(135deg, rgba(244,114,182,.08), rgba(167,139,250,.08));
+box-shadow: var(--shadow); overflow: hidden;
+}
+
+.fc-face{
+position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 24px;
+display: flex; flex-direction: column; justify-content: center; align-items: center;
+text-align: center; transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.fc-front{background: linear-gradient(135deg, rgba(244,114,182,.1), rgba(167,139,250,.05)); opacity: 1; visibility: visible;}
+.fc-back{background: linear-gradient(135deg, rgba(167,139,250,.1), rgba(244,114,182,.05)); opacity: 0; visibility: hidden;}
+.flashcard.flipped .fc-front{opacity: 0; visibility: hidden;}
+.flashcard.flipped .fc-back{opacity: 1; visibility: visible;}
+
+.fc-label{font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px;
+color: var(--accent); margin-bottom: 12px; padding: 4px 12px; background: rgba(244,114,182,.15); border-radius: 20px;}
+.fc-back .fc-label{color: var(--accent-2); background: rgba(167,139,250,.15);}
+.fc-q{font-weight: 700; font-size: 17px; line-height: 1.5; color: var(--text); max-width: 100%;}
+.fc-a{font-size: 15px; color: var(--text); line-height: 1.6; white-space: pre-line; max-width: 100%; overflow-y: auto; max-height: 180px;}
+.fc-hint{color: var(--muted); font-size: 12px; margin-top: 16px; padding: 6px 12px; background: rgba(163,173,194,.1); border-radius: 8px;}
+.fc-result-btns{display: flex; gap: 12px; margin-top: 16px; justify-content: center;}
+.fc-result-btns .btn{flex: 1; padding: 14px 20px; font-size: 15px;}
+
+.btn.icon{display:inline-flex; align-items:center; justify-content:center; gap:6px; font-size:14px;}
+.caps{font-variant: all-small-caps; letter-spacing:.4px}
+.key{font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: var(--chip);
+border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; font-size: 11px; color: var(--muted);}
+
+.card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+padding:22px; box-shadow:var(--shadow); position:relative;}
+.card h2{margin-top:0; font-size: clamp(18px, 3vw, 26px)}
+.card h3{color:var(--accent); margin-top: 1.5rem}
+.card h4{color:var(--accent-2); margin-top: 1.2rem; margin-bottom: 0.5rem}
+.copybar{position:absolute; top:12px; right:12px; display:flex; gap:8px}
+.callout{border-left:6px solid var(--accent); background:linear-gradient(90deg, rgba(244,114,182,.14), transparent);
+padding:12px 14px; border-radius: var(--r-sm); margin:12px 0}
+.callout.ex{border-left-color:var(--accent-2); background:linear-gradient(90deg, rgba(167,139,250,.14), transparent)}
+.callout.points{border-left-color:#60a5fa; background:linear-gradient(90deg, rgba(96,165,250,.14), transparent)}
+.callout.warn-box{border-left-color:var(--warn); background:linear-gradient(90deg, rgba(251,191,36,.14), transparent)}
+mark{background:linear-gradient(180deg, rgba(250,204,21,.36), rgba(250,204,21,.18)); border-radius:4px; padding:0 .2em}
+ul{margin-top:6px}
+.toc{display:flex; gap:8px; flex-wrap:wrap; margin-top:8px}
+.toc a{padding:8px 10px; border:1px solid var(--border); border-radius:12px; background:var(--surface); color:var(--link); font-weight:700; font-size:12px;}
+.muted{color:var(--muted)}
+blockquote{border-left:3px solid var(--accent-2); margin:12px 0; padding:8px 14px; background:rgba(167,139,250,.05); border-radius:0 8px 8px 0; font-style:italic;}
+
+table.data{width:100%; border-collapse:collapse; font-size:13px; margin:12px 0;}
+table.data th, table.data td{padding:8px 6px; border:1px solid var(--border); text-align:left;}
+table.data th{background:var(--chip); font-weight:700;}
+table.data tr:nth-child(even){background:rgba(122,162,255,.03);}
+
+@media print{
+.fc-panel, .toolbar, .copybar, .toc{display:none !important}
+.grid{grid-template-columns: 1fr}
+body{background:#fff; color:#000}
+.card{break-inside: avoid; border-color:#ddd; box-shadow:none}
+}
+</style>
+</head> <body data-theme="dark"> <div class="container"> <header class="hero"> <h1>🧼 COURT et al. (2016) — Qui débarrasse la table ?</h1> <p class="sub">Enquête sur la socialisation domestique primaire<br> Martine Court, Julien Bertrand, Géraldine Bois, Gaële Henri-Panabière et Olivier Vanhée | <em>Actes de la recherche en sciences sociales</em> n° 215, 2016, p. 72-83</p> <div class="toolbar"> <button class="btn" id="toggleTheme">🌗 Mode clair/sombre</button> <button class="btn warn" id="btnPrint">🖨️ Imprimer / PDF</button> <button class="btn ghost" id="btnScrollFC">🃏 Aller aux flashcards</button> </div> </header> <div class="grid" id="grid"> <!-- ============ FLASHCARDS ============ --> <aside class="fc-panel" id="flashcards"> <div class="fc-header"> <h2 class="fc-title">Flashcards <span class="caps" style="color:var(--muted)">Court et al.</span></h2> </div> <p class="meta"><span class="key">Espace</span> retourner · <span class="key">←</span> <span class="key">→</span> naviguer · <span class="key">G</span> su · <span class="key">B</span> pas su</p>
+
+text
+
+  <div class="score">
+    <span class="pill">Carte <b id="fcIndex">1</b> / <b id="fcTotal">-</b></span>
+    <span class="pill good">✅ <b id="fcGood">0</b></span>
+    <span class="pill bad">❌ <b id="fcBad">0</b></span>
+  </div>
+  <div class="progress"><i id="fcBar"></i></div>
+
+  <div class="fc-controls">
+    <button class="btn icon" id="btnPrev">⬅️ Préc.</button>
+    <button class="btn icon primary" id="btnFlip">🔄 Retourner</button>
+    <button class="btn icon" id="btnNext">Suiv. ➡️</button>
+  </div>
+  <div class="fc-controls">
+    <button class="btn icon" id="btnShuffle">🎲 Mélanger</button>
+    <button class="btn icon" id="btnReset">🔁 Reset</button>
+    <button class="btn icon" id="btnSpeak">🔊 Écouter</button>
+  </div>
+
+  <div class="fc-cardwrap">
+    <div class="flashcard" id="flashcard">
+      <div class="fc-face fc-front">
+        <div class="fc-label">❓ Question</div>
+        <div class="fc-q" id="fcQuestion">Chargement...</div>
+        <div class="fc-hint">Cliquez ou <span class="key">Espace</span></div>
+      </div>
+      <div class="fc-face fc-back">
+        <div class="fc-label">✅ Réponse</div>
+        <div class="fc-a" id="fcAnswer">Chargement...</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="fc-result-btns">
+    <button class="btn icon success" id="btnKnew">✅ J'ai su</button>
+    <button class="btn icon danger-btn" id="btnDidntKnow">❌ Je n'ai pas su</button>
+  </div>
+</aside>
+
+<!-- ============ FICHE DE COURS ============ -->
+<main>
+  <div class="card">
+    <h2>📚 Sommaire</h2>
+    <div class="toc">
+      <a href="#intro">Introduction</a>
+      <a href="#contexte">Contexte théorique</a>
+      <a href="#methode">Méthodologie</a>
+      <a href="#populaire">Groupe 1 : Classes populaires</a>
+      <a href="#mobilite">Groupe 2 : Mobilité sociale</a>
+      <a href="#culturel">Groupe 3 : Pôle culturel</a>
+      <a href="#conclusion">Conclusion</a>
+      <a href="#davidoff">Bonus : Davidoff & Hall</a>
+      <a href="#references">Références</a>
+    </div>
+  </div>
+
+  <!-- INTRODUCTION -->
+  <section class="card" id="intro">
+    <div class="copybar"><button class="btn ghost" data-copy="#intro">📋 Copier</button></div>
+    <h2>Introduction — Le paradoxe des inégalités domestiques persistantes</h2>
+    
+    <div class="callout danger">
+      <p><strong>Le constat :</strong></p>
+      <p>En dépit des changements intervenus depuis les années 1960 (généralisation de l'activité féminine salariée), la répartition des tâches domestiques au sein des couples reste <mark>nettement genrée et inégale</mark>.</p>
+    </div>
+
+    <h3>Les chiffres clés</h3>
+
+    <div class="callout">
+      <p><strong>Définition INSEE du travail domestique :</strong></p>
+      <ul>
+        <li>Tâches ménagères</li>
+        <li>Soins aux enfants</li>
+        <li>Bricolage et jardinage</li>
+      </ul>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>L'écart temporel :</strong></p>
+      <p>Les femmes consacrent chaque jour à ce travail <mark>une heure et trente minutes de plus</mark> que les hommes.</p>
+      <p class="muted">→ Cet écart a légèrement diminué depuis 1974. Le temps domestique moyen des hommes a augmenté de 30 minutes/jour, essentiellement en raison de l'accroissement de la part des retraités et des chômeurs dans la population masculine (Brousse, 2015).</p>
+    </div>
+
+    <h3>Les conséquences des inégalités domestiques</h3>
+
+    <div class="callout warn-box">
+      <p><strong>Impact sur la sphère professionnelle :</strong></p>
+      <ul>
+        <li><strong>Temps partiel :</strong> Cette inégalité amène nombre de femmes à travailler à temps partiel.</li>
+        <li><strong>Revenus réduits :</strong> Salaires, allocations chômage et pensions de retraite diminués.</li>
+        <li><strong>Plafond de verre :</strong> Dans les professions à forte disponibilité horaire, elle limite les possibilités d'ascension professionnelle des femmes.</li>
+        <li><strong>« Tapis roulant » masculin :</strong> Elle facilite en revanche les carrières des hommes (de Singly, 1987 ; Marry, 1995 ; Jacquemart, 2014).</li>
+      </ul>
+    </div>
+
+    <h3>Les causes multiples</h3>
+
+    <div class="callout points">
+      <p><strong>Deux niveaux d'explication :</strong></p>
+      <ol>
+        <li><strong>Rapports de force conjugaux :</strong> Ressources économiques et culturelles respectives, écart d'âge (Brousse, 1999 ; Brugeilles & Sébille, 2009).</li>
+        <li><strong>Socialisation primaire :</strong> Habitudes constituées au sein de la famille durant l'enfance et l'adolescence → <mark>C'est l'objet de cet article</mark>.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTEXTE THÉORIQUE -->
+  <section class="card" id="contexte">
+    <div class="copybar"><button class="btn ghost" data-copy="#contexte">📋 Copier</button></div>
+    <h2>Contexte théorique — La socialisation comme incorporation de dispositions</h2>
+    
+    <h3>La notion de disposition (Bourdieu)</h3>
+
+    <div class="callout">
+      <p><strong>Définition des dispositions :</strong></p>
+      <p>Produits d'un apprentissage <mark>précoce, régulier et sur le long terme</mark>, elles engendrent des pratiques qui ont « toutes les propriétés des conduites instinctives et en particulier <strong>l'automatisme</strong> » (Bourdieu, 2000 [1972], p. 305).</p>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>Le pouvoir des dispositions :</strong></p>
+      <p>Parce qu'elles « échappent pour une grande part aux prises du <strong>contrôle conscient</strong> » (Bourdieu, 1998, p. 102), elles amènent parfois les individus à agir <mark>à l'encontre de leur volonté</mark>.</p>
+    </div>
+
+    <h3>Deux cas emblématiques</h3>
+
+    <div class="callout ex">
+      <p><strong>Cas 1 — Certaines femmes :</strong></p>
+      <p>Elles prennent en charge <strong>malgré elles</strong> l'essentiel du travail domestique et parental alors qu'elles aspirent à une répartition plus égalitaire avec leur conjoint.</p>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Cas 2 — Nombreux hommes :</strong></p>
+      <p>Ils consacrent peu de temps à ces tâches <strong>en dépit de leur attachement</strong> à l'idéal d'égalité entre les sexes (Kaufmann, 1992).</p>
+    </div>
+
+    <h3>La socialisation « par entraînement » (Lahire, 2001)</h3>
+
+    <div class="callout points">
+      <p><strong>Pourquoi la socialisation domestique est si « efficace » :</strong></p>
+      <p>Elle s'effectue en grande partie <mark>par la pratique</mark>. Dès la fin de l'enfance, les filles et les garçons sont mis à contribution de manière inégale, et ils intériorisent :</p>
+      <ul>
+        <li>Des <strong>savoir-faire</strong> différenciés</li>
+        <li>Des <strong>niveaux d'exigence</strong> différenciés (propreté, ordre)</li>
+        <li>Des <strong>rapports au travail domestique</strong> différenciés</li>
+      </ul>
+      <p>→ Au moment où ils débutent leur vie de couple, ils s'investissent « spontanément » de façon asymétrique.</p>
+    </div>
+
+    <h3>État de la littérature</h3>
+
+    <div class="callout warn-box">
+      <p><strong>Un angle mort de la sociologie :</strong></p>
+      <p>Les pratiques domestiques effectives des enfants ont été délaissées par la recherche.</p>
+      <ul>
+        <li><strong>Travaux sur les adultes :</strong> Évoquent parfois la socialisation des enquêtés (Chaudron, 1983 ; Dussuet, 1997 ; Kaufmann, 1992), mais ne la situent pas au centre de l'analyse.</li>
+        <li><strong>Travaux sur l'enfance :</strong> Ont bien montré comment jouets et produits culturels transmettent l'idée que le domestique = féminin (Vincent, 2001 ; Brugeilles et al., 2002), mais sans analyser les pratiques réelles.</li>
+      </ul>
+    </div>
+
+    <h3>La question de classe</h3>
+
+    <div class="callout">
+      <p><strong>Variations sociales dans les pratiques et représentations adultes :</strong></p>
+      <ul>
+        <li><strong>Norme du partage égalitaire :</strong> Promue historiquement par les classes moyennes salariées à fort capital culturel (Kellerhals et al., 1982 ; Bidou, 1984).</li>
+        <li><strong>Pratiques masculines :</strong> Le temps domestique des hommes est maximal chez les cadres et professions intermédiaires du public, minimal chez les ouvriers/employés non qualifiés et les indépendants (Brousse, 2015).</li>
+        <li><strong>Impact du diplôme féminin :</strong> La réduction de l'écart est plus importante quand les femmes sont actives et diplômées du supérieur (Brousse, 1999).</li>
+      </ul>
+    </div>
+
+    <div class="callout points">
+      <p><strong>Question de recherche :</strong></p>
+      <p>Dans quelle mesure les enfants de l'un et l'autre sexe sont-ils sollicités pour le travail domestique dans les différents lieux de l'espace social ? Quelles logiques président à ces sollicitations, et quels sont leurs effets en termes de socialisation ?</p>
+    </div>
+  </section>
+
+  <!-- MÉTHODOLOGIE -->
+  <section class="card" id="methode">
+    <div class="copybar"><button class="btn ghost" data-copy="#methode">📋 Copier</button></div>
+    <h2>Méthodologie — Enquête sur les familles nombreuses</h2>
+    
+    <h3>Objet initial de la recherche</h3>
+
+    <div class="callout">
+      <p><strong>Financement CNAF :</strong></p>
+      <p>L'enquête portait initialement sur les <strong>parcours scolaires</strong> des enfants de familles nombreuses.</p>
+      <p>Objectif : Analyser comment l'agrandissement de la fratrie modifie les formes de socialisation familiale et affecte les performances scolaires.</p>
+    </div>
+
+    <h3>Le matériau utilisé pour cet article</h3>
+
+    <div class="callout ex">
+      <p><strong>Un usage secondaire des entretiens :</strong></p>
+      <p>Les entretiens comportaient des questions sur la prise en charge des tâches domestiques par les enfants, pour :</p>
+      <ol>
+        <li>Savoir si les aînés compensaient la perte de disponibilité parentale.</li>
+        <li>Disposer d'indicateurs sur le degré de <strong>rationalisation de la vie domestique</strong> (propice à la constitution de dispositions scolairement rentables : ordre, auto-contrainte, planification — Lahire, 1995).</li>
+      </ol>
+    </div>
+
+    <h3>Pourquoi les familles nombreuses ?</h3>
+
+    <div class="callout points">
+      <p><strong>Trois avantages méthodologiques :</strong></p>
+      <ol>
+        <li><strong>Charge de travail plus lourde :</strong> Les enfants sont plus susceptibles d'être sollicités que dans les petites fratries → effet de <mark>« loupe grossissante »</mark>.</li>
+        <li><strong>Fratries mixtes :</strong> Plus de probabilités d'avoir des filles ET des garçons → comparaison systématique selon le sexe.</li>
+        <li><strong>Écarts d'âge :</strong> Permettent de confier aux aînés des soins aux cadets.</li>
+      </ul>
+    </div>
+
+    <h3>Composition du corpus</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Nombre de familles</th>
+          <th>Nombre d'entretiens</th>
+          <th>Jeunes interviewés</th>
+          <th>Autres entretiens</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>19 familles</strong></td>
+          <td><strong>32 entretiens</strong></td>
+          <td>12 filles, 7 garçons (18-27 ans)</td>
+          <td>Un parent ou un aîné</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <p><strong>Situation des jeunes au moment de l'entretien :</strong></p>
+      <ul>
+        <li>12 font des études</li>
+        <li>6 sont actifs</li>
+        <li>1 en année sabbatique</li>
+      </ul>
+      <p><strong>Logement :</strong></p>
+      <ul>
+        <li>7 vivent chez leurs parents</li>
+        <li>4 seuls, 4 en couple, 2 en colocation, 2 chez des parents proches</li>
+      </ul>
+    </div>
+
+    <h3>Recrutement</h3>
+
+    <div class="callout warn-box">
+      <p><strong>Mode de recrutement :</strong></p>
+      <p>Principalement par <strong>interconnaissance</strong> (difficulté d'accéder à une population rare et non agrégée).</p>
+      <p><strong>Précautions méthodologiques :</strong></p>
+      <ul>
+        <li>Les enquêteurs ne connaissaient pas les interviewés avant l'entretien.</li>
+        <li>Veille à la diversification sociale de la population.</li>
+      </ul>
+    </div>
+
+    <h3>Composition sociale</h3>
+
+    <div class="callout">
+      <p><strong>Répartition :</strong></p>
+      <ul>
+        <li><strong>10 familles de milieux populaires</strong></li>
+        <li><strong>9 familles de classes moyennes ou supérieures</strong></li>
+      </ul>
+      <p class="muted">Note : 3 familles initialement enquêtées ont été exclues de l'analyse car les questions sur le travail domestique ont donné lieu à des réponses trop lacunaires (dont 2 familles de milieux populaires précaires).</p>
+    </div>
+  </section>
+
+  <!-- GROUPE 1 : CLASSES POPULAIRES -->
+  <section class="card" id="populaire">
+    <div class="copybar"><button class="btn ghost" data-copy="#populaire">📋 Copier</button></div>
+    <h2>Groupe 1 — L'attachement à la division sexuée du travail domestique (Classes populaires)</h2>
+    
+    <h3>Profil sociologique des 10 familles</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Profession du père</th>
+          <th>Activité de la mère</th>
+          <th>Diplômes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>9 ouvriers, 1 artisan</td>
+          <td>2 inactives ; 4 essentiellement inactives ; 4 actives temps partiel</td>
+          <td>Peu ou pas de diplôme (2 bacs techno max.)</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <p><strong>Détails sur l'activité maternelle :</strong></p>
+      <ul>
+        <li><strong>2 mères :</strong> Inactives depuis la naissance de leurs premiers enfants.</li>
+        <li><strong>4 mères :</strong> Essentiellement inactives mais ont travaillé ponctuellement (femme de ménage, serveuse, aide à domicile).</li>
+        <li><strong>4 mères :</strong> Continûment actives à temps partiel (secrétaire, agent de service, aide-soignante, assistante maternelle). La durée des temps partiels et le degré d'imposition par les employeurs sont variables.</li>
+      </ul>
+    </div>
+
+    <h3>Une répartition genrée et inégale</h3>
+
+    <div class="callout danger">
+      <p><strong>Les garçons sont dispensés :</strong></p>
+      <p>Les mères ne sollicitent <mark>aucune aide</mark> de leur part pour :</p>
+      <ul>
+        <li>Le ménage</li>
+        <li>L'entretien du linge</li>
+        <li>Les soins aux cadets</li>
+      </ul>
+      <p><strong>Seule exception :</strong> Tâches autour de la table (mettre le couvert, débarrasser, faire la vaisselle), et encore, de manière ponctuelle.</p>
+    </div>
+
+    <h4>Exemple 1 : Nora Bedjaoui (deuxième d'une fratrie de 7, aînée des filles)</h4>
+
+    <div class="callout ex">
+      <p><strong>Extrait d'entretien :</strong></p>
+      <blockquote>
+        « – Est-ce que tous les enfants participaient à mettre la table, débarrassaient ?<br>
+        – Nora Bedjaoui : Oui […] En fait c'est tout le monde met la main à la pâte sinon y a rien qui se fait.<br>
+        – Et y'en a qui font plus volontiers que d'autres ?<br>
+        – N. B. : Oui.<br>
+        – Et toi t'es… ?<br>
+        – N. B. : Ben moi disons que j'ai toujours un peu tout fait. J'avais envie que ça aille vite tu vois. Des fois on a pas le temps donc tu prends dix assiettes, tu les mets sur la table et puis voilà.<br>
+        – Et ceux qui participaient le plus c'était qui sinon ?<br>
+        – N. B. : Ben en fait c'était moi. Non mais ouais en fait. Après ma petite sœur maintenant, elle a commencé à s'en occuper, surtout depuis que je suis partie, ça lui a fait un grand coup de grand : "Hou ben d'accord, faut que je m'en occupe !" »
+      </blockquote>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>⚠️ La dispense masculine "transmise" :</strong></p>
+      <p>La petite sœur dont parle Nora n'est pas la 3ème mais la <strong>4ème</strong> dans l'ordre des naissances.</p>
+      <p>→ Quand l'aînée quitte le domicile, la responsabilité passe <mark>non pas au garçon suivant</mark> mais à la plus âgée des filles.</p>
+    </div>
+
+    <h3>Une division sexuée vécue sur le mode de l'évidence</h3>
+
+    <div class="callout">
+      <p><strong>Absence de mauvaise conscience chez les parents :</strong></p>
+      <p>Beaucoup sont convaincus que les garçons ont <strong>moins de compétences</strong> que les filles pour les tâches ménagères et les soins aux jeunes enfants.</p>
+      <p>→ Il est donc préférable de confier ces tâches aux filles.</p>
+    </div>
+
+    <h4>Exemple 2 : M. Bertou</h4>
+
+    <div class="callout ex">
+      <blockquote>
+        « Nicolas, il aurait plus travaillé à l'extérieur, Alexandre [l'aîné des garçons] m'a donné plus de coups de main pour du bois, des trucs comme ça, et puis Élise [l'aînée des filles] travaillait plus avec sa mère, elle faisait le travail je veux dire entre parenthèses <strong>"de filles"</strong>, tu vois ce que je veux dire, tout ce qui est linge, des trucs comme ça, que <mark>les gars faisaient pas bien entendu</mark>. »
+      </blockquote>
+    </div>
+
+    <h4>Exemple 3 : M. dos Santos</h4>
+
+    <div class="callout danger">
+      <p><strong>Opposition ferme à l'interchangeabilité des rôles :</strong></p>
+      <blockquote>
+        « Non. Moi ça me fait de la peine de voir des hommes [faire ça]. Des fois, je vois des femmes qui fument à la terrasse et je vois les hommes qui font le linge, qui met[tent] le linge étendu. Là, <mark>ça me fait mal</mark> ça. […] Les choses elles sont pas à [leur] place quoi. […] Ma femme elle travaille beaucoup à la maison, elle se met dans sa place, c'est aussi bien. Je dis toujours à ma femme : <strong>"T'es à ta place, moi à la mienne, impeccable."</strong> »
+      </blockquote>
+    </div>
+
+    <div class="callout points">
+      <p><strong>Interprétation — Olivier Schwartz (1990) :</strong></p>
+      <blockquote>
+        « La masculinité et les valorisations qui lui sont afférentes constituent l'un des pivots essentiels d'une identité possible pour les hommes des groupes dominés. »
+      </blockquote>
+      <p>→ Retirer aux hommes de ces groupes les privilèges de leur sexe (dont la dispense du travail domestique) reviendrait à leur infliger <mark>« l'épreuve non seulement d'une blessure narcissique, mais d'une crise de légitimité »</mark>.</p>
+    </div>
+
+    <h3>Les filles contribuent de manière très conséquente</h3>
+
+    <div class="callout danger">
+      <p><strong>À partir de la 6ème environ :</strong></p>
+      <ul>
+        <li><strong>Toutes les aînées</strong> et <strong>la plupart des cadettes</strong> accomplissent ces tâches <mark>quotidiennement</mark>.</li>
+        <li><strong>Les aînées</strong> prennent également en charge une part importante des <strong>soins aux benjamins</strong> (bain, change, nourriture, coucher).</li>
+        <li><strong>Quand les parents sont peu dotés scolairement :</strong> L'aînée assure l'essentiel du <strong>suivi de la scolarité</strong> de ses germains.</li>
+      </ul>
+    </div>
+
+    <h4>Exemple 4 : Nadia Mejri (sixième d'une fratrie de 6, deuxième des filles)</h4>
+
+    <div class="callout ex">
+      <blockquote>
+        « Faire le ménage, laver, aspirer, faire les plinthes, faire les plafonds, faire le linge, faire les lits, faire les chambres. En plus ils [nos parents et nos frères] étaient maniaques donc c'était tous les jours. »
+      </blockquote>
+      <p><strong>Sur les tâches autour du repas :</strong></p>
+      <blockquote>
+        « S'ils [les frères] avaient envie d'aller faire quelque chose d'autre, ils préféraient faire ce qu'ils avaient envie plutôt que de mettre la table. »
+      </blockquote>
+    </div>
+
+    <h3>L'incorporation de dispositions puissantes</h3>
+
+    <div class="callout">
+      <p><strong>Automatisme et nécessité intérieure :</strong></p>
+      <p>Précoces et récurrentes, ces pratiques engendrent rapidement chez les filles des <strong>dispositions puissantes</strong> qui les conduisent à prendre en charge le travail domestique <mark>d'elles-mêmes</mark>, sans que leur mère ait besoin de le demander.</p>
+      <p>Pour la plupart des jeunes femmes interviewées, cela relève même d'une <strong>« nécessité intérieure intimement ressentie »</strong> (Bourdieu, 1997, p. 207).</p>
+    </div>
+
+    <h4>Exemple 5 : Leïla Kharmaz (quatrième d'une fratrie de 5, deuxième des filles)</h4>
+
+    <div class="callout ex">
+      <blockquote>
+        « Je me vois mal allongée sur le canapé pendant que ma mère passe l'aspirateur. »
+      </blockquote>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>Nuance entre aînées et cadettes :</strong></p>
+      <p>Cette nécessité est <strong>surtout visible chez les aînées</strong>. Les cadettes sont souvent décrites par leurs mères (et par elles-mêmes) comme étant plus « paresseuses » que leurs sœurs aînées.</p>
+    </div>
+
+    <h3>Logique d'aide à la mère vs Logique éducative</h3>
+
+    <div class="callout">
+      <p><strong>Logique principale = Aide :</strong></p>
+      <p>Si les mères sollicitent leurs filles, ce n'est pas en priorité pour leur <em>enseigner</em> des savoir-faire ménagers, mais avant tout pour être <mark>délestées d'une part de la charge</mark> de travail domestique qui pèse sur elles.</p>
+      <p>Cette charge est d'autant plus lourde qu'elles :</p>
+      <ul>
+        <li>N'ont pas la possibilité d'embaucher une femme de ménage</li>
+        <li>Ne peuvent compter que <strong>à la marge</strong> sur l'aide de leur conjoint</li>
+      </ul>
+    </div>
+
+    <div class="callout points">
+      <p><strong>Mais valorisation éducative existe :</strong></p>
+      <p>Cela ne signifie pas que ces tâches sont <em>dépourvues</em> de valeur éducative aux yeux des mères. Pour elles, cette prise en charge a aidé leurs filles à :</p>
+      <ul>
+        <li><strong>« Grandir »</strong></li>
+        <li>Avoir le sens des <strong>« responsabilités »</strong></li>
+        <li>Avoir <strong>« la tête sur les épaules »</strong></li>
+      </ul>
+    </div>
+
+    <h4>Exemple 6 : Mme Mejri (fierté maternelle)</h4>
+
+    <div class="callout ex">
+      <p><strong>Valorisation du rôle de « deuxième maman » :</strong></p>
+      <p>Mme Mejri indique avec fierté qu'elle a pu confier à sa fille aînée la garde de sa dernière-née lorsque celle-ci avait seulement <strong>« 40 jours »</strong>, et que la première, qui avait alors <strong>dix ans</strong>, a parfaitement su comment s'occuper de sa cadette en l'absence de ses parents.</p>
+    </div>
+
+    <h3>Une inégalité atténuée dans les familles populaires les mieux dotées</h3>
+
+    <div class="callout points">
+      <p><strong>Profil de ces familles :</strong></p>
+      <ul>
+        <li>Mieux dotées sur le plan <strong>économique</strong> et <strong>culturel</strong></li>
+        <li>Pas de périodes de chômage ou d'invalidité des pères</li>
+        <li>Plupart des mères continûment actives</li>
+        <li>Au moins un parent avec BEP ou bac</li>
+        <li><strong>Propriétaires</strong> de leur logement (maison avec jardin)</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <p><strong>Contrepartie de l'assignation des filles :</strong></p>
+      <p>Mise à contribution importante des <strong>garçons</strong> pour d'autres tâches :</p>
+      <ul>
+        <li>Jardinage</li>
+        <li>Découpe et rangement du bois</li>
+        <li>Travaux d'agrandissement de la maison</li>
+        <li>Réparations diverses</li>
+      </ul>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Une forme spécifique d'égalitarisme :</strong></p>
+      <p>Ces parents sont attachés au principe de l'<strong>égalité entre les sexes</strong> en ce qui concerne les tâches bénéficiant à l'ensemble de la famille.</p>
+      <p>Tout en étant convaincus que certains travaux conviennent mieux aux hommes et d'autres aux femmes, ils revendiquent systématiquement qu'ils traitent leurs garçons <mark>à égalité</mark> avec leurs filles.</p>
+      <p>→ Idéal de répartition <strong>différenciée mais égale</strong> du travail domestique au sens large.</p>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>Impact de la norme des études longues :</strong></p>
+      <p>Comme nombre de parents de milieux populaires (Beaud, 2002 ; Poullaouec, 2010), ces parents ont fait leur la <strong>norme des études longues</strong>.</p>
+      <p><strong>Effet sur les sollicitations envers les filles :</strong></p>
+      <ul>
+        <li>Souhaitant qu'elles puissent consacrer à leur travail scolaire tout le temps requis, ils s'efforcent de <strong>limiter</strong> les sollicitations domestiques.</li>
+        <li>Ils leur donnent à entendre que ce travail doit <mark>« passer avant »</mark> les tâches ménagères.</li>
+      </ul>
+      <p class="muted">→ Les effets sont certes modestes (diminution à la marge), et bénéficient davantage aux cadettes qu'aux aînées, mais ils sont néanmoins perceptibles.</p>
+    </div>
+  </section>
+
+  <!-- GROUPE 2 : MOBILITÉ SOCIALE -->
+  <section class="card" id="mobilite">
+    <div class="copybar"><button class="btn ghost" data-copy="#mobilite">📋 Copier</button></div>
+    <h2>Groupe 2 — Reproduire les inégalités domestiques malgré soi (Classes moyennes et supérieures en mobilité sociale)</h2>
+    
+    <h3>Un rapport ambivalent</h3>
+
+    <div class="callout danger">
+      <p><strong>Le paradoxe central :</strong></p>
+      <p>Les parents adhèrent au principe d'un <strong>partage égalitaire</strong> des tâches entre filles et garçons, mais les assignent pourtant de manière <mark>très asymétrique</mark>.</p>
+      <p>Comme dans les familles populaires :</p>
+      <ul>
+        <li>Les mères sollicitent nettement plus leurs <strong>filles</strong> (surtout les aînées) pour les seconder dans le travail ménager et les soins aux cadets.</li>
+        <li>Lorsqu'elles s'adressent aux garçons, ceux-ci trouvent régulièrement des <strong>prétextes</strong> pour ne pas accomplir les tâches.</li>
+        <li>Par indulgence ou fatalisme, les mères se retournent alors vers leurs filles (jugées plus « serviables »).</li>
+      </ul>
+    </div>
+
+    <h3>Profil sociologique des 6 familles</h3>
+
+    <div class="callout">
+      <p><strong>Caractéristique commune : La mobilité sociale</strong></p>
+      <p>Parents de classes moyennes ou supérieures ayant <mark>tous connu une certaine mobilité sociale</mark>, généralement ascendante.</p>
+      <p>→ Ils ont intériorisé des représentations <strong>hétérogènes</strong> du travail domestique.</p>
+    </div>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Diplômes</th>
+          <th>Professions des pères</th>
+          <th>Professions des mères</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Tous le bac ou équivalent ; à 3 exceptions près, études supérieures</td>
+          <td>Agriculteur, technicien, gérant puis moniteur d'auto-école, chef de petite entreprise, médecin hospitalier, directeur d'entreprise</td>
+          <td>Assistante d'éducation, formatrice, médecin du travail, kinésithérapeute, secrétaire de direction</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <p><strong>Activité maternelle :</strong></p>
+      <ul>
+        <li>Certaines ont connu de longues périodes d'inactivité quand les enfants étaient petits.</li>
+        <li>Toutes ont néanmoins été actives (à temps partiel) durant plusieurs années.</li>
+        <li>Quelques-unes l'ont été de façon continue.</li>
+      </ul>
+    </div>
+
+    <h3>Adhésion à la norme égalitaire (en discours)</h3>
+
+    <div class="callout points">
+      <p><strong>Norme du partage égalitaire :</strong></p>
+      <p>Appartenant aux classes moyennes/supérieures depuis leur entrée dans la vie active, ces parents ont largement fait leur la norme dominante (en discours) dans ces lieux de l'espace social.</p>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Manifestations concrètes :</strong></p>
+      <ul>
+        <li>Dans les entretiens, ils indiquent que leurs fils <strong>devaient</strong> s'acquitter de tâches ménagères autant que leurs filles (ménage, table, vaisselle, chambre).</li>
+        <li><strong>Tentatives de tours de rôle :</strong> Dans quasiment toutes ces familles, des plannings ont été instaurés pour les corvées autour du repas.</li>
+      </ul>
+    </div>
+
+    <div class="callout warn-box">
+      <p><strong>⚠️ L'échec systématique :</strong></p>
+      <p>À une exception près, ces plannings n'ont pas été tenus au-delà de <strong>quelques semaines</strong>.</p>
+      <p>→ Mais le fait d'avoir <em>tenté</em> de les mettre en place atteste de la volonté des parents de voir leur fils contribuer autant que leurs filles.</p>
+    </div>
+
+    <h4>Exemple 1 : Mme Bernier (stigmatisation des garçons qui « feintent »)</h4>
+
+    <div class="callout ex">
+      <p><strong>Mme Bernier se plaint :</strong></p>
+      <p>Son fils Éric (deuxième garçon d'une fratrie de sept) a toujours <strong>« tiré au flanc »</strong>.</p>
+      <blockquote>
+        « Y a Éric sur le canapé qui boit un coup et il tend son verre comme ça, [Marion] elle le prend, elle va le laver. Alors je braille… »
+      </blockquote>
+    </div>
+
+    <h3>Reproduction malgré soi : les racines de l'ambivalence</h3>
+
+    <div class="callout danger">
+      <p><strong>Expériences socialisatrices des mères :</strong></p>
+      <p>Les mères de ce groupe ont <mark>toutes grandi dans des familles</mark> où dominait le <strong>modèle de complémentarité</strong> des rôles masculins et féminins au sein du foyer.</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Origines sociales des mères :</strong></p>
+      <ul>
+        <li><strong>La plupart :</strong> Issues de familles de milieux populaires ou de petites classes moyennes où les femmes avaient peu ou pas de diplôme et étaient inactives.</li>
+        <li><strong>Une exception :</strong> Née dans une famille bourgeoise catholique traditionnelle, où la mère a cessé de travailler à la naissance de son premier enfant, et où le père (directeur d'hôpital) était opposé à l'activité professionnelle des femmes. Elle est formatrice dans un lycée, son conjoint dirige une petite entreprise.</li>
+      </ul>
+    </div>
+
+    <h3>Les mécanismes de reproduction en pratique</h3>
+
+    <div class="callout">
+      <p><strong>1. Perception différenciée des compétences :</strong></p>
+      <p>Dans les entretiens, plusieurs mères laissent entrevoir leur sentiment que les filles ont <strong>naturellement</strong> plus de compétences et/ou de goût que les garçons pour les tâches domestiques <mark>en raison de leur sexe</mark>.</p>
+    </div>
+
+    <h4>Exemple 2 : Mme Foucart (naturalisation du « don » féminin)</h4>
+
+    <div class="callout ex">
+      <p><strong>Réflexion à voix haute :</strong></p>
+      <p>Après avoir expliqué que sa fille aînée Camille est « douée » pour différentes tâches (cuisine, couture, ménage), Mme Foucart réfléchit sur l'origine de ce don :</p>
+      <blockquote>
+        « Je sais pas si c'est moi qui lui en ai plus demandé, si c'est elle qui était peut-être compréhensive, si elle était peut-être plus dégourdie aussi… […] Est-ce que c'est aussi une question de caractère ? Est-ce que c'est tout ça ajouté – la position dans la fratrie, <mark>le fait que ce soit une fille</mark> – [je sais pas] mais Camille <strong>elle voit les choses</strong> [les choses à faire dans la maison], alors que <strong>les garçons, ils ont le nez dessus, ils le voient pas</strong>. »
+      </blockquote>
+    </div>
+
+    <div class="callout">
+      <p><strong>2. Devoir implicite des filles :</strong></p>
+      <p>Les mères (et leurs conjoints) semblent ne pas se défaire de la conviction que leurs filles ont le <strong>devoir</strong> de les seconder dans le travail domestique.</p>
+    </div>
+
+    <h4>Exemple 3 : Geneviève Lemaire (aînée d'une fratrie de 5)</h4>
+
+    <div class="callout ex">
+      <p><strong>Extrait d'entretien (long mais révélateur) :</strong></p>
+      <blockquote>
+        « – Geneviève Lemaire : J'ai toujours eu/ c'est elle [ma mère] qui me l'a appris/ j'ai toujours eu le sentiment de pas aimer être inutile en fait. Donc c'est vrai que [quand je m'ennuyais] je faisais le repassage. Mais j'avais quand même le sentiment de le faire <mark>un peu par obligation</mark>. C'est-à-dire qu'elle [ma mère] me le demandait, elle me disait : "Faudrait faire ça", ou alors elle me disait : "Ho j'ai encore le repassage à faire !", pour moi <strong>c'était un ordre</strong> quoi. Implicitement c'était une façon de me dire : "Tu pourrais le faire".<br>
+        – Et ça elle le demandait moins à Sébastien et à Catherine ?<br>
+        – G. L. : Sébastien rien du tout.<br>
+        – Elle lui disait pas : "Y'a le repassage à faire ?"<br>
+        – G. L. : Ha mais <strong>Sébastien c'est un garçon !</strong> (ton grinçant). Rien du tout, non rien du tout.<br>
+        – Et Catherine ?<br>
+        – G. L. : Catherine n'a pas été dans la même optique que [moi]. Moi c'est comme si mon père m'avait toujours demandé implicitement : <strong>"Aide ta mère"</strong>, <strong>"T'es la plus grande tu dois aider ta mère"</strong>, vous voyez, j'ai ça dans la tête : <mark>"C'est ton devoir d'aider ta mère, tu dois aider ta mère, tu dois aider ta mère"</mark> – chose qu'il a beaucoup moins faite avec Catherine. »
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- GROUPE 3 : PÔLE CULTUREL -->
+  <section class="card" id="culturel">
+    <div class="copybar"><button class="btn ghost" data-copy="#culturel">📋 Copier</button></div>
+    <h2>Groupe 3 — Une socialisation domestique moins différenciée ("Nouvelles" classes moyennes salariées)</h2>
+    
+    <h3>Caractéristiques générales</h3>
+
+    <div class="callout points">
+      <p><strong>Profil de ces 3 familles :</strong></p>
+      <ul>
+        <li>Les mères sollicitent globalement <strong>assez peu</strong> leurs enfants pour le travail ménager et les soins aux cadets.</li>
+        <li>Lorsqu'elles le font, elles s'efforcent de distribuer ces tâches de façon <mark>équivalente</mark> entre filles et fils.</li>
+      </ul>
+      <p><strong>Résultat :</strong></p>
+      <ul>
+        <li>Les garçons contribuent <strong>plus</strong> que dans les groupes précédents.</li>
+        <li>Les filles contribuent <strong>sensiblement moins</strong> (différence surtout nette pour les aînées).</li>
+      </ul>
+    </div>
+
+    <h3>Profil sociologique</h3>
+
+    <table class="data">
+      <thead>
+        <tr>
+          <th>Profession des mères</th>
+          <th>Profession des pères</th>
+          <th>Origine sociale</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Infirmière psychiatrique, professeure de SES, sage-femme</td>
+          <td>Instituteur, chargé d'étude secteur public, chef d'entreprise</td>
+          <td>Tous ont un père cadre sup./profession libérale/chef d'entreprise ET/OU une mère bachelière/diplômée du sup.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="callout">
+      <p><strong>Deux caractéristiques communes :</strong></p>
+      <ol>
+        <li><strong>Appartenance au pôle culturel :</strong> "Nouvelles" classes moyennes salariées développées dans les années 1960-70 (santé, éducation, travail social).</li>
+        <li><strong>Reproduction sociale :</strong> Parents eux-mêmes originaires de catégories scolairement bien dotées.</li>
+      </ol>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Activité maternelle :</strong></p>
+      <p>Toutes les trois ont été <strong>continûment actives</strong> depuis le début de leur carrière, le plus souvent à temps partiel.</p>
+    </div>
+
+    <h3>Disposition 1 : Une conception spécifique de l'enfance</h3>
+
+    <div class="callout points">
+      <p><strong>L'enfance comme âge oisif :</strong></p>
+      <p>Travaillant de longue date au sein d'institutions scolaires ou médico-psychologiques, ces mères sont disposées à adhérer à la définition de l'enfance qui domine dans ces univers :</p>
+      <p>→ Un âge fait <strong>« de jeux et de leçons »</strong> (Zelizer, 1985, p. 11), autrement dit d'activités <mark>distractives et/ou propices au développement</mark> cognitif, psychologique et moteur des plus jeunes.</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Conséquence :</strong></p>
+      <p>Elles souhaitent que leurs enfants ne consacrent pas trop de temps à des tâches domestiques qu'elles perçoivent comme :</p>
+      <ul>
+        <li><strong>Rébarbatives</strong></li>
+        <li><strong>Sans valeur « éducative »</strong></li>
+      </ul>
+      <p>→ Elles leur adressent des demandes <mark>limitées</mark> dans ce domaine.</p>
+    </div>
+
+    <h4>Exemple 1 : Mme Denissov</h4>
+
+    <div class="callout ex">
+      <p><strong>Vision du travail domestique comme « problème d'adulte » :</strong></p>
+      <ul>
+        <li>Elle a peu mis ses enfants à contribution pour le <strong>ménage des parties communes</strong> parce qu'elle considérait que cette tâche devait être accomplie par elle et son mari, et qu'elle ne <mark>« concernait pas »</mark> les enfants.</li>
+        <li>Elle a peu sollicité ses aînés (y compris sa fille) pour <strong>s'occuper des cadets</strong>, parce qu'elle jugeait que ce type de travail était <mark>« un problème d'adulte, pas un problème d'enfant »</mark>.</li>
+      </ul>
+    </div>
+
+    <h3>Disposition 2 : Attachement fort à l'égalité entre les sexes</h3>
+
+    <div class="callout points">
+      <p><strong>Un attachement moins ambivalent :</strong></p>
+      <p>Par rapport au groupe précédent, ces mères manifestent un attachement <strong>fort</strong> et <mark>moins ambivalent</mark> au principe de l'égalité entre les sexes dans la sphère domestique.</p>
+    </div>
+
+    <h4>Exemple 2 : Mme Denissov (suite)</h4>
+
+    <div class="callout ex">
+      <blockquote>
+        « Si je demandais un coup de main, je le demandais à tous. »
+      </blockquote>
+    </div>
+
+    <h4>Exemple 3 : Famille Dallier (fratrie de garçons)</h4>
+
+    <div class="callout ex">
+      <p><strong>Transmission d'une norme égalitaire explicite :</strong></p>
+      <blockquote>
+        « Ma mère, elle nous a tous appris à repasser parce qu'elle ne veut pas qu'on laisse ça aux femmes. »
+      </blockquote>
+      <p class="muted">(Témoignage de l'aîné de la fratrie)</p>
+    </div>
+
+    <h3>Application pratique de l'égalité</h3>
+
+    <div class="callout">
+      <p><strong>En pratique, les mères ont effectivement travaillé à ce que :</strong></p>
+      <ul>
+        <li>Leurs garçons prennent en charge une partie du travail domestique.</li>
+        <li>Dans les fratries mixtes, ils le fassent <mark>autant que leurs sœurs</mark>.</li>
+      </ul>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Tours de rôle tenus :</strong></p>
+      <p>Dans les fratries mixtes, des règles ont été instaurées pour la répartition des corvées autour du repas.</p>
+      <p>→ <mark>Elles ont été respectées.</mark></p>
+      <p class="muted">(Contrairement au groupe 2 où elles ont échoué au bout de quelques semaines)</p>
+    </div>
+
+    <div class="callout points">
+      <p><strong>Moindre tolérance aux stratégies d'évitement :</strong></p>
+      <p>Par rapport aux mères du groupe précédent, celles de ce groupe semblent avoir <strong>moins toléré</strong> que leurs fils esquivent les contraintes ménagères.</p>
+      <p>→ Aucune ne décrit ses garçons comme ayant fait preuve d'une mauvaise volonté particulière ou comme ayant tenté d'échapper aux tâches par différentes stratégies.</p>
+    </div>
+
+    <h3>Rapports de force conjugaux favorables</h3>
+
+    <div class="callout warn-box">
+      <p><strong>Ressources économiques et culturelles :</strong></p>
+      <p>Cette moindre tolérance doit aussi être mise en relation avec une répartition spécifique des ressources entre les parents, qui met les mères en position de <strong>force</strong> :</p>
+      <ul>
+        <li><strong>Toutes</strong> ont été continûment actives (vs mères du groupe 2 souvent inactives par périodes).</li>
+        <li><strong>Toutes</strong> sont un peu (et parfois nettement) <mark>plus dotées scolairement</mark> que leur mari.</li>
+      </ul>
+      <p>→ Ces caractéristiques les mettent en position de <strong>demander – et d'obtenir –</strong> davantage de leurs fils et de leur conjoint en termes de travail domestique.</p>
+      <p class="muted">Dans le premier cas, la mère possède le DE de sage-femme, son conjoint un BTS ; dans le deuxième, la mère est agrégée, le père licencié en droit ; dans le troisième, la mère a le DE d'infirmière, le père est diplômé de l'école normale primaire.</p>
+    </div>
+
+    <h3>Disposition 3 : Conception individualiste des relations familiales</h3>
+
+    <div class="callout points">
+      <p><strong>Logique d'autonomie vs Logique de service :</strong></p>
+      <p>À la différence des groupes précédents, l'accomplissement des tâches domestiques n'est pas sous-tendu ici par un impératif <em>d'entraide</em> entre les générations (filles aidant les mères), mais par un impératif <mark>d'autonomie</mark>.</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Ce que les mères souhaitent :</strong></p>
+      <p>Non pas (ou pas principalement) que leurs enfants <em>les aident</em> dans ces tâches, mais avant tout qu'ils soient <strong>capables de les accomplir eux-mêmes</strong>, au moment présent et dans leur future vie adulte.</p>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Conséquences pratiques :</strong></p>
+      <p><strong>Elles sollicitent assez peu pour :</strong></p>
+      <ul>
+        <li>Les tâches bénéficiant aux autres (ménage parties communes, repasser les vêtements des autres, préparer les repas, s'occuper quotidiennement des cadets).</li>
+      </ul>
+      <p><strong>Mais elles demandent (filles ET garçons) de prendre en charge :</strong></p>
+      <ul>
+        <li>Les tâches qui les concernent <mark>individuellement</mark></li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <p><strong>Progression des exigences selon l'âge :</strong></p>
+      <ul>
+        <li><strong>Dès 10-11 ans :</strong> Ranger leur chambre eux-mêmes + la nettoyer.</li>
+        <li><strong>Au fur et à mesure qu'ils grandissent :</strong>
+          <ul>
+            <li>Se préparer à manger quand les parents sont absents</li>
+            <li>Faire une machine s'ils ont besoin de linge en dehors des lessives familiales</li>
+            <li>Repasser leurs vêtements</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <h3>Conditions matérielles favorables</h3>
+
+    <div class="callout warn-box">
+      <p><strong>Ressources économiques et conditions de travail :</strong></p>
+      <p>Cette socialisation relativement égalitaire est aussi <strong>facilitée – voire permise –</strong> par des ressources et des conditions de travail spécifiques.</p>
+      <p>Les mères peuvent plus facilement limiter les demandes qu'elles adressent à leurs enfants parce que la charge de travail domestique qui pèse sur elles est <mark>plus légère</mark>.</p>
+    </div>
+
+    <div class="callout">
+      <p><strong>Facteurs de légèreté :</strong></p>
+      <ul>
+        <li><strong>Dans deux familles :</strong> Salaires élevés → Embauche d'une <strong>femme de ménage</strong> plusieurs heures/semaine pendant plus de dix ans.</li>
+        <li><strong>Dans la troisième famille :</strong> Conditions de travail favorisant un <strong>partage relativement équilibré</strong> du travail domestique au sein du couple :
+          <ul>
+            <li>Père instituteur → peut s'occuper des enfants hors temps scolaire.</li>
+            <li>Mère infirmière à l'hôpital → travaille souvent le soir et le week-end, son conjoint doit régulièrement la remplacer.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+
+    <h3>Une subversion des rapports sociaux de sexe ?</h3>
+
+    <h4>Dispositions potentiellement favorables à l'égalité</h4>
+
+    <div class="callout points">
+      <p><strong>Socialisés dans ces contextes, les jeunes ont constitué des dispositions potentiellement favorables à un partage égalitaire futur :</strong></p>
+    </div>
+
+    <h4>Exemple 4 : Laurent Latouche (en colocation avec 3 filles)</h4>
+
+    <div class="callout ex">
+      <ul>
+        <li>Prépare à manger <strong>quotidiennement</strong> pour ses colocataires.</li>
+        <li>S'occupe des courses alimentaires.</li>
+        <li>Fait « sa part de ménage ».</li>
+      </ul>
+    </div>
+
+    <h4>Exemple 5 : Fille aînée de la famille Latouche</h4>
+
+    <div class="callout ex">
+      <p><strong>Peu disposée à accepter l'assignation en raison de son sexe :</strong></p>
+      <p>Les enfants devaient débarrasser la table quotidiennement. La fille aînée avait instauré une règle : cette corvée revenait à <mark>celui qui quittait la table en premier</mark>.</p>
+      <p>→ Tous les enfants de la fratrie, <strong>y compris les filles</strong>, veillaient scrupuleusement à son application.</p>
+    </div>
+
+    <h4>Limites du potentiel de subversion</h4>
+
+    <div class="callout danger">
+      <p><strong>Limite 1 : L'externalisation vers d'autres femmes</strong></p>
+      <p>Dans deux familles sur trois, la socialisation égalitaire va de pair avec :</p>
+      <ul>
+        <li>Une <strong>répartition inégale</strong> du travail domestique entre les parents.</li>
+        <li>L'embauche d'une <strong>femme de ménage</strong>.</li>
+      </ul>
+      <p>→ Si les enfants ont grandi auprès d'une mère leur apprenant que le travail domestique n'est pas féminin par essence, ils ont aussi vécu dans une situation propre à leur inculquer <mark>sur un mode pratique</mark> la conviction inverse : habitués depuis l'enfance à ce que l'essentiel de leurs besoins domestiques soient pris en charge <strong>par des femmes</strong>.</p>
+    </div>
+
+    <h4>Exemple 6 : Erwan Dallier — Le hiatus entre dispositions et représentations</h4>
+
+    <div class="callout danger">
+      <p><strong>Limite 2 : Dispositions pratiques ≠ Égalitarisme dans les projets de vie</strong></p>
+      <p>Les dispositions domestiques acquises peuvent cohabiter avec des représentations traditionnelles de la division sexuée du travail, propices à une répartition inégale future au sein du couple.</p>
+    </div>
+
+    <div class="callout ex">
+      <p><strong>Dispositions pratiques d'Erwan Dallier :</strong></p>
+      <p>Comme Laurent Latouche, Erwan maîtrise un certain nombre de savoir-faire domestiques :</p>
+      <ul>
+        <li>Fait le ménage chez lui</li>
+        <li>Se prépare à manger lui-même</li>
+        <li>Fait ses lessives quand il revient chez ses parents</li>
+        <li>Repasse son linge</li>
+      </ul>
+      <p>Il n'attend pas de sa mère qu'elle accomplisse ces tâches pour lui.</p>
+    </div>
+
+    <div class="callout danger">
+      <p><strong>MAIS rapport à l'activité professionnelle et à la paternité :</strong></p>
+                <p>Étudiant en école d'ingénieur, Erwan souhaite <strong>faire carrière</strong>. Il entend se consacrer de manière prioritaire à son métier.</p>
+          <p>Il veut fonder une famille (3 enfants), mais n'envisage <mark>en aucune façon</mark> de subordonner sa vie professionnelle aux contraintes de sa future vie familiale.</p>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Extrait d'entretien avec Erwan Dallier :</strong></p>
+          <blockquote>
+            « – Et quand tu auras des enfants, est-ce que tu envisages éventuellement de travailler à mi-temps ou à temps partiel ?<br>
+            – Erwan Dallier : Je crois pas que ce soit possible avec mon métier. Au début je pense que ça va être dur, je vais devoir travailler beaucoup pour montrer ce que je vaux. Après, au fur et à mesure, je pense qu'on arrive à adapter, à faire un équilibre entre les deux, pour pouvoir être présent à la maison, <mark>voir ses enfants, sa femme</mark>, et profiter aussi, parce que c'est bien de gagner de l'argent, mais bon si on peut pas en profiter et profiter de sa famille, ça sert à rien. Faut trouver un juste équilibre. Travailler à mi-temps, je pense que c'est un peu trop.<br>
+            – Et ta copine, est-ce qu'elle serait prête à travailler à temps partiel ?<br>
+            – E. D. : Elle travaille dans le commerce donc je sais pas trop comment ça se passe. […] Mais je pense que si elle peut, <strong>elle aimerait bien travailler à mi-temps</strong>. »
+          </blockquote>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Analyse :</strong></p>
+          <p>Erwan se projette volontiers dans une vie de famille où sa conjointe prendrait en charge l'essentiel du travail domestique et parental, et où lui-même ne contribuerait à ces tâches que de façon <mark>secondaire</mark>.</p>
+          <p>De manière significative, il ne dit pas qu'il veut <em>« s'occuper »</em> de ses enfants mais qu'il souhaite les <em>« voir »</em> et <em>« profiter »</em> d'eux.</p>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Typologie de Michèle Ferrand (1984) :</strong></p>
+          <p>Le modèle de paternité auquel Erwan aspire n'est pas celui de la paternité <strong>« substitutive »</strong> (le père assume les mêmes fonctions que la mère), mais celui de la paternité <strong>« conjugale »</strong> :</p>
+          <p>→ L'investissement paternel dans les tâches domestiques et familiales peut éventuellement être non négligeable, mais reste néanmoins envisagé <mark>« sur le mode de l'aide, du partage ponctuel, éventuellement pour répondre à une demande de la mère »</mark> (p. 135).</p>
+        </div>
+      </section>
+
+      <!-- CONCLUSION -->
+      <section class="card" id="conclusion">
+        <div class="copybar"><button class="btn ghost" data-copy="#conclusion">📋 Copier</button></div>
+        <h2>Conclusion — Variations sociales de la socialisation domestique</h2>
+        
+        <h3>Limites de la généralisation</h3>
+
+        <div class="callout warn-box">
+          <p><strong>⚠️ Spécificités des familles nombreuses :</strong></p>
+          <p>Les observations réalisées dans cette enquête ne sauraient être généralisées sans précaution à l'ensemble des familles.</p>
+          <p><strong>Dans les foyers de 2 ou 3 enfants :</strong></p>
+          <ul>
+            <li>Les <strong>écarts d'âge</strong> entre germains sont généralement trop faibles pour qu'il soit possible de confier aux aînés une part importante des soins aux cadets.</li>
+            <li>La <strong>charge de travail domestique</strong> est plus légère → demandes moins conséquentes.</li>
+            <li>Le <strong>partage des tâches entre parents</strong> est moins inégal.</li>
+          </ul>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Mais les logiques sont transposables :</strong></p>
+          <p>Si l'investissement domestique des enfants (surtout des filles) est indiscutablement <strong>moins important</strong> dans les familles de taille réduite, les <mark>logiques qui président à la répartition sexuée</mark> des tâches entre germains n'y sont assurément pas différentes.</p>
+        </div>
+
+        <h3>Complexification du modèle populaire</h3>
+
+        <div class="callout">
+          <p><strong>Nuance sur la « récréation » populaire :</strong></p>
+          <p>Nos observations viennent complexifier l'idée selon laquelle l'enfance et l'adolescence constitueraient, dans les milieux populaires, une période de <strong>« récréation »</strong>, où il conviendrait de laisser les jeunes s'amuser et prendre du bon temps dans la mesure où ils <mark>« auront toute leur vie pour trimer »</mark> (Hoggart, 1970 ; Verret, 1988).</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Une récréation genrée :</strong></p>
+          <p>Si cette conception hédoniste de l'enfance et de l'adolescence a effectivement souvent été mise en évidence dans les travaux sur les classes populaires, l'analyse des pratiques domestiques suggère qu'elle concerne <mark>peut-être plus les garçons que les filles</mark>, et notamment <strong>les filles aînées</strong>.</p>
+        </div>
+
+        <h3>Tableau récapitulatif des trois configurations</h3>
+
+        <table class="data">
+          <thead>
+            <tr>
+              <th>Groupe</th>
+              <th>Position sociale</th>
+              <th>Répartition filles/garçons</th>
+              <th>Logique dominante</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1</strong></td>
+              <td>Classes populaires</td>
+              <td>Très inégale et assumée</td>
+              <td>Aide à la mère / Division sexuée naturalisée</td>
+            </tr>
+            <tr>
+              <td><strong>2</strong></td>
+              <td>Classes moyennes/sup. (mobilité)</td>
+              <td>Très inégale mais non assumée</td>
+              <td>Ambivalence entre norme égalitaire et habitus traditionnel</td>
+            </tr>
+            <tr>
+              <td><strong>3</strong></td>
+              <td>Classes moyennes (pôle culturel)</td>
+              <td>Indifférenciation relative</td>
+              <td>Autonomie individuelle / Priorité aux études</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Apport théorique principal</h3>
+
+        <div class="callout points">
+          <p><strong>🎯 Message clé :</strong></p>
+          <p>Si la socialisation des filles et des garçons se décline diversement en fonction des appartenances de classe, <mark>ce n'est pas seulement</mark> parce que ces appartenances orientent de manière variable le rapport que les parents entretiennent aux identités de genre et à l'égalité entre les sexes.</p>
+          <p><strong>C'est aussi parce qu'elles engendrent chez eux :</strong></p>
+          <ul>
+            <li>Des <strong>conceptions de l'enfance</strong> différenciées (temps de travail vs temps de jeu/étude)</li>
+            <li>Des <strong>conceptions de l'éducation</strong> différenciées</li>
+            <li>Des <strong>conceptions de la famille</strong> différenciées (solidarité intergénérationnelle vs autonomie individuelle)</li>
+          </ul>
+          <p>→ Qui s'avèrent en tant que telles <mark>plus ou moins propices</mark> à la construction de dispositions sexuées.</p>
+        </div>
+      </section>
+
+      <!-- DAVIDOFF & HALL -->
+      <section class="card" id="davidoff">
+        <div class="copybar"><button class="btn ghost" data-copy="#davidoff">📋 Copier</button></div>
+        <h2>📜 Bonus : Davidoff & Hall (2014 [1987]) — Contexte historique</h2>
+        <p class="sub"><em>Family Fortunes. Hommes et femmes de la bourgeoisie anglaise, 1780-1850</em></p>
+
+        <h3>Nouveau style de vie et division sexuée du travail domestique</h3>
+
+        <div class="callout points">
+          <p><strong>Contexte historique :</strong></p>
+          <p>Au tournant des 18e et 19e siècles, les familles bourgeoises anglaises dépendent de plus en plus du <strong>marché</strong>.</p>
+          <p>→ Elles sont davantage exposées aux risques d'un revenu irrégulier ou incertain.</p>
+          <p><strong>Conséquences :</strong></p>
+          <ul>
+            <li>Elles différaient les plaisirs</li>
+            <li>Évitaient de s'endetter</li>
+            <li>Élaboraient des <strong>budgets très précis</strong></li>
+          </ul>
+        </div>
+
+        <h3>L'épouse comme « fidèle régisseuse »</h3>
+
+        <div class="callout">
+          <p><strong>Assignation de la comptabilité domestique aux femmes :</strong></p>
+          <p>On gardait la trace des rentrées et des dépenses dans des livres de comptes à bon marché.</p>
+          <p>C'était l'épouse, <mark>« fidèle régisseuse des biens du mari »</mark> (catégorie chargée de sous-entendus religieux), qui devait se charger de tenir le compte des revenus « que le mari rapporte chez lui avec la satisfaction du devoir accompli ».</p>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Éducation arithmétique des filles :</strong></p>
+          <p>À cette fin, les filles étaient encouragées à apprendre l'arithmétique, <strong>non pas</strong> pour que ces « bonnes étudiantes puissent plus tard être installées à un bureau de comptable et négliger leurs devoirs de ménagères », <strong>mais</strong> pour leur permettre de suivre les rentrées et les dépenses.</p>
+          <blockquote>
+            « Toute l'aide qu'elle apporte en économisant, elle pourra la considérer comme sa propre participation à la gestion de la maison et le rôle qu'elle peut jouer pour la promotion de la famille sur "l'échelle de la société" » (Luckock, 1834, p. 16-17).
+          </blockquote>
+        </div>
+
+        <h3>Division du travail au sein de la famille</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Organisation intentionnelle :</strong></p>
+          <p>La tendance à séparer la vie mondaine et culturelle de la famille de son existence matérielle commença à avoir des effets sur les méthodes de l'économie domestique, organisant la division du travail au sein de la famille <mark>d'une manière aussi intentionnelle que dans l'entreprise</mark>.</p>
+        </div>
+
+        <div class="callout">
+          <p><strong>Activités des filles :</strong></p>
+          <p>Les filles aidaient leur mère à de multiples tâches bien qu'elles eussent aussi le temps de lire, écrire des lettres, effectuer des visites ou se promener.</p>
+          <p>L'ensemble de leurs activités étaient organisées à la journée ou à la semaine, sans être encore emprisonnées dans l'étiquette rigide qui sévit ultérieurement à la fin de l'ère victorienne.</p>
+        </div>
+
+        <h3>Transformations des repas</h3>
+
+        <div class="callout ex">
+          <p><strong>Évolutions :</strong></p>
+          <ul>
+            <li>La <strong>bière</strong> fut remplacée par le <strong>thé</strong> comme boisson principale (fin 18e).</li>
+            <li><strong>Horaire du dîner :</strong>
+              <ul>
+                <li>Vers 1820-1830 : 15h-16h</li>
+                <li>Milieu du siècle : début de soirée (Birmingham)</li>
+              </ul>
+            </li>
+            <li><strong>Grands dîners :</strong> Remplacent les visites impromptues d'autrefois. Plusieurs fois par mois, 12 convives, servis par des domestiques dans la salle à manger redécorée.</li>
+            <li><strong>« Dîner à la russe » :</strong> Plats servis les uns après les autres (vs profusion antérieure où sucré et salé étaient mélangés).</li>
+          </ul>
+        </div>
+
+        <h3>La lessive : « séisme régulier »</h3>
+
+        <div class="callout danger">
+          <p><strong>Développement depuis le 18e siècle :</strong></p>
+          <p>Le travail de lessive s'était développé depuis le 18e siècle, quand il devint nécessaire de changer plus souvent les vêtements de coton qui venaient d'apparaître.</p>
+          <p><strong>Linge concerné :</strong></p>
+          <ul>
+            <li>Draps, torchons, serviettes de lin</li>
+            <li>Faux cols de lin blanc et manchettes des hommes</li>
+            <li>Tabliers, mouchoirs, vêtements de nuit des femmes</li>
+            <li>Toute une gamme de vêtements d'enfants</li>
+          </ul>
+          <p>→ Ces habitudes manifestaient de nouvelles pratiques d'<strong>hygiène</strong>, et renforçaient la <strong>moralité</strong>.</p>
+        </div>
+
+        <div class="callout">
+          <p><strong>Organisation matérielle :</strong></p>
+          <ul>
+            <li><strong>Buanderie :</strong> Munie d'une pompe, située dans la cour, ajoutée aux résidences modernisées.</li>
+            <li>La lessive, désormais faite <mark>sur place</mark> (et non plus dans le ruisseau), devient une part de la vie du <strong>seul foyer</strong> et non plus une activité collective.</li>
+            <li>Les familles les plus aisées avaient du <strong>savon</strong> (vs lessive faite à partir de cendres de bois ou d'urine).</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Le « jour de lessive » mensuel :</strong></p>
+          <p>Une sorte de <mark>séisme régulier</mark> dans toutes les maisons.</p>
+          <p><strong>Mobilisation :</strong> Tout le monde donnait un coup de main : les femmes de la famille, les domestiques mais aussi des lavandières de l'extérieur.</p>
+          <p><strong>Processus (chez un directeur de banque) :</strong></p>
+          <ol>
+            <li>Trempage séparé (vêtements de couleur, blanc, mousselines) pendant plusieurs jours</li>
+            <li>Faire bouillir sur le fourneau</li>
+            <li>Mettre dehors pour blanchir</li>
+            <li>Rinçage</li>
+            <li>Si mauvais temps : sécher sur des fils devant le feu</li>
+            <li>Le blanc passé au bleu de lessive</li>
+          </ol>
+        </div>
+
+        <div class="callout points">
+          <p><strong>Anecdote révélatrice :</strong></p>
+          <p>Les filles cultivées d'un homme d'affaires quaker, en adoration devant Byron, lisaient tout en battant leur linge. Elles lisaient et battaient chacune leur tour et <mark>« tout ce temps, nos âmes étaient loin de cette Terre »</mark>.</p>
+        </div>
+
+        <h3>Amidonnage et repassage</h3>
+
+        <div class="callout warn-box">
+          <p><strong>Opérations finales :</strong></p>
+          <p>Les dernières opérations de l'amidonnage et du repassage permettaient au linge de se salir moins vite et renforçaient l'image d'ordre et de propreté.</p>
+          <p><strong>Mais :</strong> Il s'y consommait une <mark>grande quantité d'énergie féminine</mark>, car on utilisait des fers à repasser remplis de tisons :</p>
+          <ul>
+            <li>Danger constant de se brûler</li>
+            <li>Danger de déposer de la cendre sur le linge</li>
+          </ul>
+          <p>Les chapeaux des dames et les vêtements des enfants étaient ornés de plissés et de volants nécessitant l'utilisation de <strong>fers spéciaux</strong> et un empesage compliqué.</p>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Développement industriel :</strong></p>
+          <ul>
+            <li>Une famille d'East Anglia fit fortune en fabriquant de l'<strong>amidon</strong> pour le commerce et du <strong>bleu de lessive</strong>.</li>
+            <li>L'usine de Birmingham, qui ne produisait qu'une poignée de fers à repasser en 1808, en proposait <strong>27 modèles</strong> en 1836.</li>
+          </ul>
+        </div>
+
+        <h3>Travaux d'aiguille</h3>
+
+        <div class="callout">
+          <p><strong>Responsabilité de la bonne tenue :</strong></p>
+          <p>Les femmes avaient la responsabilité de contrôler la bonne tenue de tous les membres de la maisonnée.</p>
+          <p>Outre la lessive, elles achetaient, confectionnaient et réparaient tous les vêtements.</p>
+        </div>
+
+        <div class="callout danger">
+          <p><strong>Omniprésence invisible :</strong></p>
+          <p>Bien qu'on en ait <mark>peu de traces écrites</mark>, la vie des femmes était certainement <strong>emplie de travaux d'aiguille</strong> :</p>
+          <ul>
+            <li>Ourler les draps</li>
+            <li>Broder des coussins de chaises</li>
+            <li>Confectionner des costumes pour les garçonnets</li>
+            <li>Fabriquer des pantoufles de velours pour Noël</li>
+            <li>Coudre et raccommoder sans cesse</li>
+          </ul>
+          <p>Les filles apprenaient à faire de même <mark>dès l'âge où elles pouvaient tenir une aiguille</mark>.</p>
+        </div>
+
+        <h3>Tâches masculines</h3>
+
+        <div class="callout points">
+          <p><strong>Les hommes aussi s'occupaient de la vie de la maison :</strong></p>
+          <p>Ils étaient responsables de l'achat de certains articles :</p>
+          <ul>
+            <li>Le vin</li>
+            <li>Les livres</li>
+            <li>Les peintures</li>
+            <li>Les instruments de musique</li>
+            <li>Les véhicules</li>
+          </ul>
+        </div>
+
+        <h3>Qui faisait quoi ?</h3>
+
+        <div class="callout">
+          <p><strong>Variations selon les familles :</strong></p>
+          <p>Cela dépendait de :</p>
+          <ul>
+            <li>La taille de la maisonnée</li>
+            <li>Le nombre de domestiques</li>
+            <li>La manière dont le foyer était impliqué dans la vie de l'entreprise</li>
+          </ul>
+        </div>
+
+        <div class="callout ex">
+          <p><strong>Exemple : Famille quaker en 1830 :</strong></p>
+          <p>Les filles, dès qu'elles étaient assez grandes :</p>
+          <ul>
+            <li>Faisaient leur lit</li>
+            <li>Aidaient à la vaisselle</li>
+            <li>Allaient chercher le linge dans le jardin pour le plier</li>
+          </ul>
+          <p>Plus tard, elles « s'exerçaient à des arts d'agrément pour distraire la compagnie et, bien que cela les éloignât de leur dessin et de leurs autres distractions favorites, dans l'ensemble cela leur plaisait et les intéressait » (Fox, 1911, p. 21).</p>
+        </div>
+
+        <div class="callout warn-box">
+          <p><strong>Tâches « avilissantes » :</strong></p>
+          <p>Le plus souvent, les filles devaient :</p>
+          <ul>
+            <li>Frotter le plancher</li>
+            <li>Laver les casseroles</li>
+            <li>Nettoyer les vitres</li>
+            <li>Changer les bébés</li>
+            <li>Se charger des grosses lessives</li>
+          </ul>
+          <p>→ Ce qu'elles trouvaient <mark>avilissant</mark> et qui les empêchait de se consacrer à de plus nobles tâches.</p>
+          <p>Parfois, ces besognes étaient exécutées par toute la famille <strong>derrière les portes closes</strong> ou bien on engageait des ouvrières.</p>
+        </div>
+      </section>
+
+      <!-- RÉFÉRENCES -->
+      <section class="card" id="references">
+        <div class="copybar"><button class="btn ghost" data-copy="#references">📋 Copier</button></div>
+        <h2>📚 Références bibliographiques</h2>
+        
+        <h3>Auteurs principaux</h3>
+        <table class="data">
+          <tbody>
+            <tr>
+              <td><strong>Martine Court</strong></td>
+              <td>Co-auteure, sociologue</td>
+            </tr>
+            <tr>
+              <td><strong>Julien Bertrand</strong></td>
+              <td>Co-auteur, sociologue</td>
+            </tr>
+            <tr>
+              <td><strong>Géraldine Bois</strong></td>
+              <td>Co-auteure, sociologue</td>
+            </tr>
+            <tr>
+              <td><strong>Gaële Henri-Panabière</strong></td>
+              <td>Co-auteure, sociologue</td>
+            </tr>
+            <tr>
+              <td><strong>Olivier Vanhée</strong></td>
+              <td>Co-auteur, sociologue</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Références citées dans l'article</h3>
+
+        <h4>Sur le travail domestique et les inégalités de genre</h4>
+        <ul>
+          <li><strong>Brousse, Cécile</strong> (1999), « La répartition du travail domestique entre conjoints reste très largement spécialisée et inégale », in INSEE, <em>France, portrait social, 1999-2000</em>, p. 135-151.</li>
+          <li><strong>Brousse, Cécile</strong> (2015), « La vie quotidienne en France depuis 1974. Les enseignements de l'enquête Emploi du temps », <em>Économie et statistique</em>, 478-479-480, p. 79-117.</li>
+          <li><strong>Brousse, Cécile</strong> (2015), « Travail professionnel, tâches domestiques, temps "libre" : quelques déterminants sociaux de la vie quotidienne », <em>Économie et statistique</em>, 478-479-480, p. 119-154.</li>
+          <li><strong>Brugeilles, Carole & Sébille, Pascal</strong> (2009), « La participation des pères aux soins et à l'éducation des enfants. L'influence des rapports sociaux de sexe entre les parents et entre les générations », <em>Politiques sociales et familiales</em>, 95, p. 19-32.</li>
+          <li><strong>Chabaud-Rychter, Danielle, Fougeyrollas-Schwebel, Dominique & Sonthonnax, Françoise</strong> (1985), <em>Espace et temps du travail domestique</em>, Paris, Librairie des Méridiens.</li>
+          <li><strong>Chaudron, Martine</strong> (1983), « Heur et malheur de la cuisinière », <em>Les Temps modernes</em>, 438, p. 1349-1359.</li>
+          <li><strong>Dussuet, Annie</strong> (1997), <em>Logiques domestiques. Essai sur les représentations du travail domestique chez les femmes actives de milieu populaire</em>, Paris, L'Harmattan.</li>
+          <li><strong>Kaufmann, Jean-Claude</strong> (1992), <em>La Trame conjugale. Analyse du couple par son linge</em>, Paris, Nathan.</li>
+        </ul>
+
+        <h4>Sur la socialisation et la reproduction sociale</h4>
+        <ul>
+          <li><strong>Bourdieu, Pierre</strong> (1998), <em>La Domination masculine</em>, Paris, Seuil.</li>
+          <li><strong>Bourdieu, Pierre</strong> (1997), <em>Méditations pascaliennes</em>, Paris, Seuil.</li>
+          <li><strong>Bourdieu, Pierre</strong> (2000 [1972]), <em>Esquisse d'une théorie de la pratique</em>, Paris, Seuil.</li>
+          <li><strong>Lahire, Bernard</strong> (1995), <em>Tableaux de familles. Heurs et malheurs scolaires en milieux populaires</em>, Paris, Gallimard/Seuil.</li>
+          <li><strong>Lahire, Bernard</strong> (2001), « Héritages sexués : incorporation des habitudes et des croyances », in Thierry Blöss (dir.), <em>La Dialectique des rapports hommes-femmes</em>, Paris, PUF, p. 9-25.</li>
+        </ul>
+
+        <h4>Sur les classes moyennes et les modes de vie</h4>
+        <ul>
+          <li><strong>Bidou, Catherine</strong> (1984), <em>Les Aventuriers du quotidien. Essai sur les nouvelles classes moyennes</em>, Paris, PUF.</li>
+          <li><strong>Kellerhals, Jean, Perrin, Jean-François, Steinauer-Cresson, Geneviève, Vonèche, Laura & Wirth, Geneviève</strong> (1982), <em>Mariages au quotidien. Inégalités sociales, tensions culturelles et organisation familiale</em>, Lausanne, P.-M. Favre.</li>
+        </ul>
+
+        <h4>Sur les classes populaires</h4>
+        <ul>
+          <li><strong>Beaud, Stéphane</strong> (2002), <em>80 % au bac… et après ? Les enfants de la démocratisation scolaire</em>, Paris, La Découverte.</li>
+          <li><strong>Hoggart, Richard</strong> (1970), <em>La Culture du pauvre</em>, Paris, Minuit.</li>
+          <li><strong>Poullaouec, Tristan</strong> (2010), <em>Le Diplôme, arme des faibles. Les familles ouvrières et l'école</em>, Paris, La Dispute.</li>
+          <li><strong>Schwartz, Olivier</strong> (1990), <em>Le Monde privé des ouvriers. Hommes et femmes du Nord</em>, Paris, PUF.</li>
+          <li><strong>Verret, Michel</strong> (1988), <em>La Culture ouvrière</em>, Saint-Sébastien-sur-Loire, ACL Éd./Société Crocus.</li>
+        </ul>
+
+        <h4>Sur la socialisation enfantine et le genre</h4>
+        <ul>
+          <li><strong>Antill, John K., Goodnow, Jacqueline J., Russell, Graeme & Cotton, Sandra</strong> (1996), "The influence of parents and family context on children's involvement in household tasks", <em>Sex Roles</em>, 34(3-4), p. 215-236.</li>
+          <li><strong>Brugeilles, Carole, Cromer, Isabelle & Cromer, Sylvie</strong> (2002), « Les représentations du masculin et du féminin dans les albums illustrés ou comment la littérature enfantine contribue à élaborer le genre », <em>Population</em>, 57(2), p. 261-292.</li>
+          <li><strong>Pélage, Agnès, Brachet, Sara, Brugeilles, Carole, Paillet, Anne, Rollet, Catherine & Samuel, Olivia</strong> (2016), « Alors c'est quoi, une fille ou un garçon ? Travail de préparation autour du genre pendant la grossesse », <em>Actes de la recherche en sciences sociales</em>, 214, p. 30-45.</li>
+          <li><strong>Vincent, Sandrine</strong> (2001), <em>Le Jouet et ses usages sociaux</em>, Paris, La Dispute.</li>
+        </ul>
+
+        <h4>Sur les carrières professionnelles et le genre</h4>
+        <ul>
+          <li><strong>de Singly, François</strong> (1987), <em>Fortune et infortune de la femme mariée</em>, Paris, PUF.</li>
+          <li><strong>Ferrand, Michèle</strong> (1984), « Paternité et vie professionnelle », in Collectif, <em>Le Sexe du travail. Structures familiales et système productif</em>, Grenoble, PUG, p. 127-139.</li>
+          <li><strong>Jacquemart, Alban</strong> (2014), « "J'ai une femme exceptionnelle". Carrière des hommes hauts fonctionnaires et arrangements conjugaux », <em>Connaissance de l'emploi</em>, 114, p. 1-4.</li>
+          <li><strong>Marry, Catherine</strong> (1995), « Polytechniciennes = polytechniciens ? », <em>Les Cahiers du Mage</em>, 3-4, p. 73-86.</li>
+        </ul>
+
+        <h4>Contexte historique</h4>
+        <ul>
+          <li><strong>Davidoff, Leonore & Hall, Catherine</strong> (2014 [1987]), <em>Family Fortunes. Hommes et femmes de la bourgeoisie anglaise, 1780-1850</em>. Avant-propos d'Eleni Varikas, traduit de l'anglais (Grande-Bretagne) par Christine Wünscher, révision Isabelle Clair, « Le genre du monde », Paris, La Dispute.</li>
+          <li><strong>Luckock, James</strong> (1834), <em>Hints for Practical Economy in the Management of Household Affairs</em>, Birmingham, J. Drake.</li>
+          <li><strong>Fox, Marion Elizabeth</strong> (1911), <em>Mary Pease. A Memoir by her Daughter</em>, non publié.</li>
+          <li><strong>Zelizer, Viviana A.</strong> (1985), <em>Pricing the Priceless Child. The Changing Social Value of Children</em>, Princeton, Princeton University Press.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+</div>
+
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const $$ = s => Array.from(document.querySelectorAll(s));
+
+  $('#toggleTheme').addEventListener('click', () => {
+    document.body.setAttribute('data-theme', document.body.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+  });
+  $('#btnPrint').addEventListener('click', () => window.print());
+  $('#btnScrollFC').addEventListener('click', () => $('#flashcards').scrollIntoView({ behavior: 'smooth', block: 'start' }));
+
+  $$('[data-copy]').forEach(btn => {
+    btn.addEventListener('click', async () => {
+      const el = document.querySelector(btn.getAttribute('data-copy'));
+      if (!el) return;
+      try {
+        await navigator.clipboard.writeText(el.innerText.trim());
+        btn.textContent = '✅ Copié !';
+        setTimeout(() => btn.textContent = '📋 Copier', 1500);
+      } catch (e) {
+        btn.textContent = '❌ Erreur';
+        setTimeout(() => btn.textContent = '📋 Copier', 1500);
+      }
+    });
+  });
+
+  const CARDS = [
+    // CONTEXTE GÉNÉRAL
+    { q: "Quel est l'écart moyen de temps de travail domestique quotidien entre hommes et femmes (définition INSEE) ?", a: "Les femmes y consacrent 1h30 de plus que les hommes.\n(Définition INSEE : ménage, enfants, bricolage, jardinage)" },
+    { q: "Depuis 1974, comment a évolué le temps domestique des hommes ?", a: "Il a augmenté de 30 minutes par jour, essentiellement en raison de l'accroissement de la part des retraités et des chômeurs dans la population masculine (Brousse, 2015)." },
+    { q: "Quelles sont les 3 conséquences professionnelles des inégalités domestiques pour les femmes ?", a: "1) Temps partiel contraint\n2) Revenus réduits (salaires, allocations, pensions)\n3) Plafond de verre (limite à l'ascension professionnelle)" },
+    { q: "Qui bénéficie d'un effet « tapis roulant » dans les carrières grâce aux inégalités domestiques ?", a: "Les hommes (de Singly, 1987 ; Marry, 1995 ; Jacquemart, 2014).\nLa prise en charge du domestique par leur conjointe facilite leur disponibilité professionnelle." },
+    
+    // THÉORIE
+    { q: "Qu'est-ce qu'une disposition selon Bourdieu ?", a: "Produit d'un apprentissage précoce, régulier et sur le long terme, elle engendre des pratiques qui ont « toutes les propriétés des conduites instinctives et en particulier l'automatisme » (Bourdieu, 2000 [1972], p. 305)." },
+    { q: "Pourquoi les dispositions sont-elles si puissantes ?", a: "Parce qu'elles « échappent pour une grande part aux prises du contrôle conscient » (Bourdieu, 1998, p. 102).\n→ Elles amènent parfois les individus à agir à l'encontre de leur volonté." },
+    { q: "Qu'est-ce que la socialisation « par entraînement » selon Lahire (2001) ?", a: "Une socialisation qui s'effectue en grande partie par la pratique (et non seulement par le discours).\n→ Les enfants sont mis à contribution de manière inégale et intériorisent des savoir-faire, des niveaux d'exigence et des rapports au travail domestique différenciés." },
+    { q: "Quels sont les 3 types d'éléments intériorisés par la socialisation domestique « par entraînement » ?", a: "1) Des savoir-faire différenciés\n2) Des niveaux d'exigence différenciés (propreté, ordre)\n3) Des rapports au travail domestique différenciés" },
+    
+    // MÉTHODOLOGIE
+    { q: "Combien de familles et d'entretiens composent le corpus de l'enquête ?", a: "19 familles, 32 entretiens (12 filles, 7 garçons de 18-27 ans + un parent ou aîné).\nFinancement CNAF." },
+    { q: "Pourquoi enquêter sur des familles nombreuses (4 enfants ou +) ?", a: "1) Charge domestique plus lourde → sollicitations plus fréquentes (effet de « loupe grossissante »)\n2) Fratries souvent mixtes → comparaison systématique fille/garçon\n3) Écarts d'âge permettent de confier aux aînés des soins aux cadets" },
+    { q: "Quelle était la répartition sociale de l'échantillon ?", a: "10 familles de milieux populaires\n9 familles de classes moyennes ou supérieures" },
+    { q: "Quel était l'objet initial de la recherche ?", a: "Étudier les parcours scolaires des enfants de familles nombreuses.\nAnalyser comment l'agrandissement de la fratrie modifie les formes de socialisation familiale et affecte les performances scolaires." },
+    
+    // GROUPE 1 : CLASSES POPULAIRES
+    { q: "Quel est le profil des 10 familles du groupe 1 (classes populaires) ?", a: "Pères : 9 ouvriers, 1 artisan\nMères : 2 inactives ; 4 essentiellement inactives ; 4 actives temps partiel\nDiplômes : Peu ou pas (max. 2 bacs techno)" },
+    { q: "Comment les garçons sont-ils sollicités dans les familles populaires (groupe 1) ?", a: "Ils sont largement dispensés :\n- Aucune aide pour ménage, linge, soins aux cadets\n- Seule exception : tâches autour de la table (ponctuellement)" },
+    { q: "Comment les filles sont-elles sollicitées dans les familles populaires (groupe 1) ?", a: "De manière très conséquente :\n- Dès la 6ème, participation quotidienne\n- Surtout les aînées : ménage, soins aux cadets, suivi scolaire des germains\n- Deviennent des « secondes mamans »" },
+    { q: "Qu'est-ce qui justifie la dispense des garçons dans les familles populaires ?", a: "1) Croyance que les garçons sont naturellement moins compétents\n2) Le travail domestique = sphère féminine (évidence)\n3) Préserver la masculinité des hommes des groupes dominés (Schwartz, 1990)" },
+    { q: "Que dit le père dos Santos sur le travail domestique masculin ?", a: "« Moi ça me fait de la peine de voir des hommes [faire ça]. […] Ça me fait mal. […] Ma femme elle se met dans sa place, c'est aussi bien. Je dis toujours :T'es à ta place, moi à la mienne, impeccable. »\n→ Opposition ferme à l'interchangeabilité des rôles" },
+    { q: "Pourquoi Schwartz dit-il que retirer les privilèges domestiques aux hommes de groupes dominés serait violent ?", a: "« La masculinité et les valorisations qui lui sont afférentes constituent l'un des pivots essentiels d'une identité possible pour les hommes des groupes dominés. »\n→ Leur retirer ces privilèges = blessure narcissique + crise de légitimité" },
+    { q: "Qu'est-ce qu'une « nécessité intérieure intimement ressentie » (Bourdieu, 1997) ?", a: "Les filles accomplissent le travail domestique d'elles-mêmes, sans qu'on ait besoin de le demander.\nEx : Leïla Kharmaz : « Je me vois mal allongée sur le canapé pendant que ma mère passe l'aspirateur. »" },
+    { q: "Quelle est la logique principale des sollicitations des filles dans les classes populaires ?", a: "Logique d'AIDE à la mère (délestage de la charge), plus que logique éducative (transmission de savoir-faire).\nMais valorisation éducative existe : grandir, avoir le sens des responsabilités, « la tête sur les épaules »." },
+    { q: "Quelle nuance observe-t-on dans les familles populaires propriétaires d'une maison avec jardin ?", a: "Les garçons sont mis à contribution pour tâches extérieures (jardin, bois, travaux).\n→ Forme d'égalitarisme : répartition « différenciée mais égale »\nImpact de la norme des études longues : limite (modérément) les sollicitations envers les filles." },
+    { q: "Que montre l'exemple de Nora Bedjaoui sur la transmission de la charge domestique ?", a: "Quand l'aînée quitte le domicile, la responsabilité passe NON PAS au garçon suivant mais à la plus âgée des filles.\nSa petite sœur (4ème de la fratrie) reprend les tâches." },
+    
+    // GROUPE 2 : MOBILITÉ SOCIALE
+    { q: "Quel est le paradoxe central du groupe 2 (classes moyennes en mobilité) ?", a: "Adhésion au principe du partage égalitaire EN DISCOURS, mais assignation très asymétrique EN PRATIQUE.\n→ « Inégalité malgré soi »" },
+    { q: "Quel est le profil des 6 familles du groupe 2 ?", a: "Parents en mobilité sociale (souvent ascendante).\nDiplômes : tous bac ou équivalent, études sup. sauf 3 exceptions.\nPères : agriculteur, technicien, gérant, chef PME, médecin, directeur.\nMères : actives qualifiées (formatrice, médecin du travail, kiné, secrétaire de direction)." },
+    { q: "Quelles sont les origines sociales des mères du groupe 2 ?", a: "Toutes ont grandi dans des familles où dominait le modèle de complémentarité des rôles masculins/féminins.\nLa plupart : issues de milieux populaires où les femmes étaient inactives et peu diplômées." },
+    { q: "Que révèle l'extrait d'entretien avec Mme Foucart ?", a: "Naturalisation du « don » féminin :\n« Camille elle voit les choses [à faire], alors que les garçons, ils ont le nez dessus, ils le voient pas. »\n→ Perception que les filles sont naturellement plus compétentes (en raison de leur sexe)" },
+    { q: "Comment Geneviève Lemaire décrit-elle l'injonction domestique reçue de ses parents ?", a: "« J'ai ça dans la tête : C'est ton devoir d'aider ta mère, tu dois aider ta mère, tu dois aider ta mère »\nQuand elle demandait le repassage à sa mère, « pour moi c'était un ordre ».\nSon frère Sébastien : « Rien du tout. Ha mais Sébastien c'est un garçon ! » (ton grinçant)" },
+    { q: "Qu'est-ce qui a échoué systématiquement dans les familles du groupe 2 ?", a: "Les tours de rôle pour les corvées autour du repas.\nIls n'ont pas été tenus au-delà de quelques semaines (sauf 1 exception).\nMais leur mise en place atteste de la VOLONTÉ égalitaire des parents." },
+    
+    // GROUPE 3 : PÔLE CULTUREL
+    { q: "Quelles sont les 2 caractéristiques sociales communes des 3 familles du groupe 3 ?", a: "1) Appartenance au pôle CULTUREL : « nouvelles » classes moyennes salariées (santé, éducation, travail social)\n2) REPRODUCTION SOCIALE : parents eux-mêmes issus de catégories scolairement bien dotées" },
+    { q: "Quel est le profil professionnel des parents du groupe 3 ?", a: "Mères : infirmière psychiatrique, prof de SES, sage-femme (toutes continûment actives)\nPères : instituteur, chargé d'étude secteur public, chef d'entreprise\nOrigine : tous ont un père cadre sup/prof libérale/chef d'entreprise ET/OU mère bac+/diplômée sup." },
+    { q: "Quelle conception de l'enfance domine dans le groupe 3 ?", a: "L'enfance comme âge oisif, fait « de jeux et de leçons » (Zelizer, 1985).\n→ Activités distractives et/ou propices au développement cognitif, psychologique et moteur.\nLes tâches domestiques sont perçues comme rébarbatives et sans valeur éducative." },
+    { q: "Comment Mme Denissov justifie-t-elle de peu solliciter ses enfants ?", a: "- Ménage parties communes : « ne concernait pas les enfants », c'est le travail des parents.\n- Soins aux cadets : « un problème d'adulte, pas un problème d'enfant »\n+ « Si je demandais un coup de main, je le demandais à tous. »" },
+    { q: "Quelle norme égalitaire explicite transmet la mère de la famille Dallier (fratrie de garçons) ?", a: "« Ma mère, elle nous a tous appris à repasser parce qu'elle ne veut pas qu'on laisse ça aux femmes. »\n(Témoignage de l'aîné)" },
+    { q: "Qu'est-ce qui distingue pratiquement le groupe 3 du groupe 2 concernant les tours de rôle ?", a: "Dans le groupe 3, les règles de répartition des corvées autour du repas ont été TENUES.\n(Contrairement au groupe 2 où elles ont échoué au bout de quelques semaines)" },
+    { q: "Pourquoi les mères du groupe 3 sont-elles en position de force pour imposer l'égalité ?", a: "1) Toutes continûment actives (vs groupe 2 souvent inactives par périodes)\n2) Toutes plus dotées scolairement que leur mari\n→ Peuvent demander – et obtenir – davantage de leurs fils et conjoints" },
+    { q: "Quelle est la différence entre logique d'aide et logique d'autonomie ?", a: "Logique d'AIDE (groupes 1 & 2) : L'enfant doit aider la famille (service collectif).\nLogique d'AUTONOMIE (groupe 3) : L'enfant doit savoir se débrouiller seul (compétence individuelle)." },
+    { q: "Quelles tâches les enfants du groupe 3 doivent-ils accomplir ?", a: "NON PAS les tâches collectives (ménage commun, soins aux cadets).\nMAIS les tâches individuelles :\n- Dès 10-11 ans : ranger et nettoyer LEUR chambre\n- Puis : préparer LEUR repas, faire LEUR lessive, repasser LEURS vêtements" },
+    { q: "Quelles conditions matérielles facilitent l'égalité dans le groupe 3 ?", a: "1) Dans 2 familles : Salaires élevés → femme de ménage plusieurs h/semaine pendant 10+ ans\n2) Dans 1 famille : Conditions de travail favorisant partage conjugal (père instit, mère infirmière avec horaires irréguliers)" },
+    { q: "Quelles sont les 2 limites du potentiel de subversion du groupe 3 ?", a: "1) EXTERNALISATION vers d'autres femmes (femme de ménage) → Les enfants voient toujours des femmes faire le ménage\n2) HIATUS dispositions/représentations : Les garçons acquièrent des compétences pratiques mais gardent une vision de paternité « conjugale » (aide ponctuelle) vs « substitutive » (égalité totale)" },
+    { q: "Que révèle le cas d'Erwan Dallier ?", a: "Il maîtrise les savoir-faire domestiques (ménage, cuisine, lessive, repassage).\nMAIS il envisage de se consacrer prioritairement à sa carrière, et que sa future conjointe travaillera à mi-temps.\nIl veut « voir » et « profiter » de ses enfants (pas « s'en occuper »).\n→ Paternité « conjugale » (aide) ≠ « substitutive » (égalité)" },
+    
+    // CONCLUSION
+    { q: "Pourquoi faut-il nuancer la généralisation des résultats aux familles de 2-3 enfants ?", a: "Dans ces familles :\n- Écarts d'âge trop faibles pour confier soins aux cadets\n- Charge domestique plus légère → demandes moins conséquentes\n- Partage conjugal moins inégal\nMAIS les logiques de répartition sexuée restent les mêmes." },
+    { q: "Comment l'article complexifie-t-il l'idée de la « récréation » populaire (Hoggart, Verret) ?", a: "L'idée que l'enfance populaire = temps de jeu (« ils auront toute leur vie pour trimer ») concerne peut-être plus les GARÇONS que les FILLES.\n→ Les filles aînées ne vivent PAS une « récréation »." },
+    { q: "Quel est le principal apport théorique de l'article ?", a: "Les appartenances de classe influencent la socialisation domestique NON SEULEMENT via les normes de genre, MAIS AUSSI via :\n- Les conceptions de l'enfance (travail vs jeu/étude)\n- Les conceptions de l'éducation\n- Les conceptions de la famille (solidarité intergénérationnelle vs autonomie individuelle)" },
+    
+    // DAVIDOFF & HALL
+    { q: "Quel est le rôle de l'épouse bourgeoise au 19e siècle selon Davidoff & Hall ?", a: "La « fidèle régisseuse des biens du mari » :\n- Tenir la comptabilité domestique (livres de comptes)\n- Superviser les domestiques\n- Gérer la morale et la matérialité du foyer" },
+    { q: "Pourquoi les filles bourgeoises apprennent-elles l'arithmétique au 19e siècle ?", a: "NON PAS pour travailler dans un bureau,\nMAIS pour pouvoir tenir les comptes du foyer.\n« Toute l'aide qu'elle apporte en économisant, elle pourra la considérer comme sa propre participation à la gestion de la maison » (Luckock, 1834)" },
+    { q: "Qu'est-ce que le « jour de lessive » au 19e siècle ?", a: "Un « séisme régulier » mensuel mobilisant toutes les femmes de la maison (famille + domestiques + lavandières).\nProcessus long : trempage (plusieurs jours), bouillir, blanchir, rincer, sécher, bleu de lessive." },
+    { q: "Pourquoi la lessive s'est-elle développée au 19e siècle ?", a: "Apparition des vêtements de coton → nécessité de changer plus souvent.\n→ Manifestait de nouvelles pratiques d'HYGIÈNE et renforçait la MORALITÉ." },
+    { q: "Que révèle l'anecdote des filles quaker lisant Byron en battant le linge ?", a: "« Tout ce temps, nos âmes étaient loin de cette Terre »\n→ Les filles cultivées accomplissaient les tâches domestiques tout en s'évadant mentalement par la lecture." },
+    { q: "Qu'est-ce qui consommait « une grande quantité d'énergie féminine » au 19e siècle ?", a: "L'amidonnage et le repassage :\n- Fers remplis de tisons → danger de brûlures et de tacher le linge de cendre\n- Plissés et volants → fers spéciaux et empesage compliqué\nUsine de Birmingham : 1 poignée de fers en 1808 → 27 modèles en 1836" },
+    { q: "Quels achats étaient réservés aux hommes au 19e siècle ?", a: "Les achats valorisés ou liés à l'extérieur :\n- Le vin\n- Les livres\n- Les peintures\n- Les instruments de musique\n- Les véhicules" },
+    { q: "Pourquoi les travaux d'aiguille des femmes ont-ils « peu de traces écrites » (Davidoff & Hall) ?", a: "Car cette activité était omniprésente mais invisible/banalisée.\nLes femmes et filles cousaient et racommodaient sans cesse dès qu'elles pouvaient tenir une aiguille.\nSeuls les objets (boîtes à ouvrage, couvertures matelassées) témoignent de ce travail." },
+    
+    // AUTEURS & CONCEPTS
+    { q: "Qui sont les 5 auteur·es de l'article « Qui débarrasse la table ? » ?", a: "Martine Court, Julien Bertrand, Géraldine Bois, Gaële Henri-Panabière et Olivier Vanhée.\nPublié dans Actes de la recherche en sciences sociales n° 215, 2016, p. 72-83." },
+    { q: "Quelle est la typologie de Michèle Ferrand (1984) sur la paternité ?", a: "Paternité SUBSTITUTIVE : Le père assume les mêmes fonctions que la mère (égalité totale).\nPaternité CONJUGALE : Investissement sur le mode de l'aide, du partage ponctuel, en réponse à une demande de la mère." },
+    { q: "Citez 3 travaux sur le travail domestique et les inégalités conjugales.", a: "1) Kaufmann (1992) – La Trame conjugale\n2) Dussuet (1997) – Logiques domestiques (milieux populaires)\n3) Brousse (1999, 2015) – Statistiques INSEE sur répartition domestique" },
+    { q: "Citez 3 travaux sur les classes populaires cités dans l'article.", a: "1) Schwartz (1990) – Le Monde privé des ouvriers\n2) Hoggart (1970) – La Culture du pauvre\n3) Verret (1988) – La Culture ouvrière" }
+  ];
+
+  let currentIndex = 0;
+  let cardOrder = CARDS.map((_, i) => i);
+  let isFlipped = false;
+  let goodCount = 0;
+  let badCount = 0;
+
+  const flashcard = $('#flashcard');
+  const fcQuestion = $('#fcQuestion');
+  const fcAnswer = $('#fcAnswer');
+  const fcIndex = $('#fcIndex');
+  const fcTotal = $('#fcTotal');
+  const fcBar = $('#fcBar');
+  const fcGood = $('#fcGood');
+  const fcBad = $('#fcBad');
+
+  fcTotal.textContent = CARDS.length;
+
+  function updateCard() {
+    const card = CARDS[cardOrder[currentIndex]];
+    fcQuestion.textContent = card.q;
+    fcAnswer.textContent = card.a;
+    fcIndex.textContent = currentIndex + 1;
+    fcBar.style.width = ((currentIndex + 1) / CARDS.length * 100) + '%';
+    isFlipped = false;
+    flashcard.classList.remove('flipped');
+  }
+
+  function updateScore() {
+    fcGood.textContent = goodCount;
+    fcBad.textContent = badCount;
+  }
+
+  function flipCard() {
+    isFlipped = !isFlipped;
+    flashcard.classList.toggle('flipped', isFlipped);
+  }
+
+  function nextCard() {
+    currentIndex = (currentIndex + 1) % CARDS.length;
+    updateCard();
+  }
+
+  function prevCard() {
+    currentIndex = (currentIndex - 1 + CARDS.length) % CARDS.length;
+    updateCard();
+  }
+
+  function shuffleCards() {
+    for (let i = cardOrder.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [cardOrder[i], cardOrder[j]] = [cardOrder[j], cardOrder[i]];
+    }
+    currentIndex = 0;
+    updateCard();
+  }
+
+  function resetCards() {
+    cardOrder = CARDS.map((_, i) => i);
+    currentIndex = 0;
+    goodCount = 0;
+    badCount = 0;
+    updateCard();
+    updateScore();
+  }
+
+  function speakText() {
+    const text = isFlipped ? CARDS[cardOrder[currentIndex]].a : CARDS[cardOrder[currentIndex]].q;
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.cancel();
+      const utterance = new SpeechSynthesisUtterance(text);
+      utterance.lang = 'fr-FR';
+      utterance.rate = 0.9;
+      window.speechSynthesis.speak(utterance);
+    }
+  }
+
+  function markKnew() { goodCount++; updateScore(); nextCard(); }
+  function markDidntKnow() { badCount++; updateScore(); nextCard(); }
+
+  flashcard.addEventListener('click', flipCard);
+  $('#btnFlip').addEventListener('click', flipCard);
+  $('#btnNext').addEventListener('click', nextCard);
+  $('#btnPrev').addEventListener('click', prevCard);
+  $('#btnShuffle').addEventListener('click', shuffleCards);
+  $('#btnReset').addEventListener('click', resetCards);
+  $('#btnSpeak').addEventListener('click', speakText);
+  $('#btnKnew').addEventListener('click', markKnew);
+  $('#btnDidntKnow').addEventListener('click', markDidntKnow);
+
+  document.addEventListener('keydown', (e) => {
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+    switch(e.code) {
+      case 'Space': e.preventDefault(); flipCard(); break;
+      case 'ArrowRight': e.preventDefault(); nextCard(); break;
+      case 'ArrowLeft': e.preventDefault(); prevCard(); break;
+      case 'KeyG': e.preventDefault(); markKnew(); break;
+      case 'KeyB': e.preventDefault(); markDidntKnow(); break;
+    }
+  });
+
+  updateCard();
+  updateScore();
+})();
+</script>
+</body>
+</html>
